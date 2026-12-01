@@ -1,5 +1,17 @@
 # AI Meeting Summarizer
 
+**One-file version: `meeting_summarizer.py`** contains the entire project (FastAPI, Whisper, Gemini, PostgreSQL, background jobs with retries, evaluation).
+
+```bash
+pip install fastapi uvicorn python-multipart sqlalchemy "psycopg[binary]" faster-whisper google-genai   # + ffmpeg
+export GEMINI_API_KEY=your-key
+python meeting_summarizer.py serve                  # API + docs at http://localhost:8000/docs
+python meeting_summarizer.py summarize samples/ES2008c.mp3
+python meeting_summarizer.py eval samples/          # scores the 5 AMI meetings, writes eval_report.json
+```
+
+It uses SQLite by default; set `DATABASE_URL=postgresql+psycopg://meetings:meetings@localhost:5432/meetings` (with `docker compose up -d`) for PostgreSQL. The `app/` package, `summarize.py` and `eval/` below are the same project split into modules.
+
 ## Quick start (simplest way, with Gemini)
 
 Get a key at https://aistudio.google.com/apikey, then:
