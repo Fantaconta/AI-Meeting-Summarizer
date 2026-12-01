@@ -10,9 +10,9 @@ Env:     GEMINI_API_KEY   required
                           postgresql+psycopg://meetings:meetings@localhost:5432/meetings
          GEMINI_MODEL (gemini-2.5-flash), WHISPER_MODEL (base), CHUNK_SECONDS (600), MAX_RETRIES (3)
 
-Run:     python meeting_summarizer.py serve                 # API at http://localhost:8000/docs
-         python meeting_summarizer.py summarize FILE         # audio or .txt, prints result, no server/DB
-         python meeting_summarizer.py eval samples/          # score vs <name>.human.json, writes eval_report.json
+Run:     python standalone/meeting_summarizer.py serve                 # API at http://localhost:8000/docs
+         python standalone/meeting_summarizer.py summarize FILE         # audio or .txt, prints result, no server/DB
+         python standalone/meeting_summarizer.py eval samples/          # score vs <name>.human.json, writes eval_report.json
 """
 import argparse
 import difflib
@@ -323,7 +323,7 @@ def create_app():
     return app
 
 
-try:  # lets `uvicorn meeting_summarizer:app` work; the summarize/eval commands don't need FastAPI
+try:  # lets `uvicorn --app-dir standalone meeting_summarizer:app` work; the summarize/eval commands don't need FastAPI
     app = create_app()
 except ImportError:
     app = None
