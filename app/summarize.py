@@ -34,13 +34,68 @@ def parse_extraction(raw: str) -> Extraction:
     return Extraction.model_validate(json.loads(match.group(0)))
 
 
-def extract(transcript: str) -> Extraction:
+def _chat(system: str, user: str) -> str:
+    """Send one request to the configured LLM provider and return the raw text."""
+    if settings.llm_provider == "ollama":
+        import httpx
+        resp = httpx.post(
+            f"{settings.ollama_url}/api/chat",
+            json={
+                "model": settings.ollama_model,
+                "stream": False,
+                "format": "json",
+                "options": {"temperature": 0, "num_ctx": settings.ollama_num_ctx},
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            },
+            timeout=900,
+        )
+        resp.raise_for_status()
+        return resp.json()["message"]["content"]
     import anthropic
-    client = anthropic.Anthropic(api_key=settings.anthropic_api_key)
-    msg = client.messages.create(
-        model=settings.llm_model,
-        max_tokens=2000,
-        system=SYSTEM,
-        messages=[{"role": "user", "content": f"Transcript:\n\n{transcript}"}],
+    msg = anthropic.Anthropic(api_key=settings.anthropic_api_key).messages.create(
+        model=settings.llm_model, max_tokens=2000, system=SYSTEM,
+        messages=[{"role": "user", "content": user}],
     )
-    return parse_extraction(msg.content[0].text)
+    return msg.content[0].text
+
+
+def _chunks(transcript: str, max_words: int) -> list[str]:
+    """Split on line boundaries into pieces of roughly max_words words."""
+    pieces, cur, count = [], [], 0
+    for line in transcript.splitlines() or [transcript]:
+        n = len(line.split())
+        if cur and count + n > max_words:
+            pieces.append("\n".join(cur))
+            cur, count = [], 0
+        cur.append(line)
+        count += n
+    if cur:
+        pieces.append("\n".join(cur))
+    return pieces
+
+
+MERGE_SYSTEM = """You merge partial meeting summaries into one. Return ONLY JSON: {"summary": "3-6 sentence summary of the whole meeting"}."""
+
+
+def _dedupe(items, key):
+    seen, out = set(), []
+    for it in items:
+        k = key(it).strip().lower()
+        if k and k not in seen:
+            seen.add(k)
+            out.append(it)
+    return out
+
+
+def extract(transcript: str) -> Extraction:
+    pieces = _chunks(transcript, settings.llm_chunk_words)
+    parts = [parse_extraction(_chat(SYSTEM, f"Transcript:\n\n{p}")) for p in pieces]
+    if len(parts) == 1:
+        return parts[0]
+    joined = "\n".join(f"Part {i + 1}: {p.summary}" for i, p in enumerate(parts))
+    summary = json.loads(re.search(r"\{.*\}", _chat(MERGE_SYSTEM, joined), re.DOTALL).group(0))["summary"]
+    return Extraction(
+        summary=summary,
+        decisions=_dedupe([d for p in parts for d in p.decisions], lambda d: d),
+        action_items=_dedupe([a for p in parts for a in p.action_items], lambda a: a.task),
+    )
