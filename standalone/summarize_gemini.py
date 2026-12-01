@@ -1,7 +1,7 @@
 """Simple meeting summarizer using Gemini.
 
-Usage:  python summarize.py samples/ES2008c.mp3      (audio: mp3, wav, m4a, ...)
-        python summarize.py samples/ES2008c.txt      (transcript text)
+Usage:  python standalone/summarize_gemini.py samples/ES2008c.mp3      (audio: mp3, wav, m4a, ...)
+        python standalone/summarize_gemini.py samples/ES2008c.txt      (transcript text)
 Needs:  pip install google-genai, and GEMINI_API_KEY in the environment.
 Output: JSON with transcript, summary, decisions and action items; also saved next to the input as <name>.summary.json
 """
