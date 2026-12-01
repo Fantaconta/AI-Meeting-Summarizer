@@ -1,9 +1,9 @@
 """Score generated summaries/action items against human-written references.
 
 Layout:  samples/<name>.txt          transcript
-         samples/<name>.human.json   {"summary": "...", "action_items": [{"task": "...", "owner": "..."}]}
+         samples/<name>.human.json   {"summary": "...", "decisions": ["..."], "action_items": [{"task": "...", "owner": "optional"}]}
 Usage:   python -m eval.evaluate samples/ [--out eval/report.json]
-Metrics: summary token-F1, action-item recall/precision (fuzzy task match), owner accuracy.
+Metrics: summary token-F1, decision recall, action-item recall/precision (fuzzy match), owner accuracy (when the reference lists owners).
 Misses are written to the report so prompts can be refined.
 """
 import argparse
@@ -30,8 +30,18 @@ def token_f1(pred: str, ref: str) -> float:
     return 2 * prec * rec / (prec + rec)
 
 
+STOP = set("a an the to of and or will would should be is are was were for on in at by with that this it as we they their our".split())
+
+
+def content_words(text: str) -> set[str]:
+    return {w for w in tokens(text) if w not in STOP and len(w) > 2}
+
+
 def similar(a: str, b: str) -> float:
-    return difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio()
+    """Best of character similarity and content-word containment (robust to paraphrase)."""
+    wa, wb = content_words(a), content_words(b)
+    contain = len(wa & wb) / min(len(wa), len(wb)) if wa and wb else 0.0
+    return max(difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio(), contain)
 
 
 def match_items(pred: list[dict], ref: list[dict], threshold: float = 0.5):
@@ -54,12 +64,17 @@ def match_items(pred: list[dict], ref: list[dict], threshold: float = 0.5):
 def score_meeting(pred: dict, ref: dict) -> dict:
     matched, misses, extras = match_items(pred["action_items"], ref.get("action_items", []))
     n_ref, n_pred = len(ref.get("action_items", [])), len(pred["action_items"])
-    owner_ok = sum(1 for p, r in matched if (p.get("owner") or "").lower() == (r.get("owner") or "").lower())
+    with_owner = [(p, r) for p, r in matched if r.get("owner")]  # AMI references name roles, not owners
+    owner_ok = sum(1 for p, r in with_owner if (p.get("owner") or "").lower() == r["owner"].lower())
+    ref_dec = [{"task": d} for d in ref.get("decisions", [])]
+    dec_matched, dec_misses, _ = match_items([{"task": d} for d in pred.get("decisions", [])], ref_dec, 0.4)
     return {
         "summary_f1": round(token_f1(pred["summary"], ref["summary"]), 3),
         "action_recall": round(len(matched) / n_ref, 3) if n_ref else None,
         "action_precision": round(len(matched) / n_pred, 3) if n_pred else None,
-        "owner_accuracy": round(owner_ok / len(matched), 3) if matched else None,
+        "owner_accuracy": round(owner_ok / len(with_owner), 3) if with_owner else None,
+        "decision_recall": round(len(dec_matched) / len(ref_dec), 3) if ref_dec else None,
+        "missed_decisions": [m["task"] for m in dec_misses],
         "missed_action_items": misses,
         "extra_action_items": extras,
     }
@@ -77,7 +92,7 @@ def main():
             continue
         pred = extract(transcript.read_text()).model_dump()
         report[transcript.stem] = score_meeting(pred, json.loads(ref_path.read_text()))
-        print(transcript.stem, {k: v for k, v in report[transcript.stem].items() if not k.endswith("items")})
+        print(transcript.stem, {k: v for k, v in report[transcript.stem].items() if not k.startswith(("missed", "extra"))})
     Path(args.out).write_text(json.dumps(report, indent=2))
     print(f"Report written to {args.out} ({len(report)} meetings)")
 

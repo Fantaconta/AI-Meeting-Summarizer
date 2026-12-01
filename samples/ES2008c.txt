@@ -1,0 +1,1140 @@
+Speaker A: Mm-hmm.
+Speaker B: Mm yeah.
+Speaker A: Okay. I g yeah. Time is it?
+Speaker D: Fourteen twenty six.
+Speaker A: Okay. Lovely to see you all again. Um it's our conceptual design meeting and it's starting at approximately fourteen twenty five and so we have forty minutes for this one again and so we'll go just after three o'clock. Um okay our agenda, we're gonna do an opening, I'm gonna review the minutes of the last meeting, then we'll have your three presentations um and then we'll have to make a decision on the remote control concepts, and finally we'll close.
+Speaker B: Okay
+Speaker A: So
+Speaker B: .
+Speaker A: opening. Um these are our minutes from r the functional design. We decided our target group is the focus on who can afford it, because we have international appeal and we said it's for all age groups, different um functions of it. Our main objectives were simplicity and fashion. And s um in specific functions are something to keep the remote from getting lost, large buttons for the essential functions, a possibility for extra functions, like a sliding a sliding piece and a long-life battery or a charging station. Okay, now three presentations. I'd like to do it in this order, first do the conceptual specification of components, properties and materials um
+Speaker B: That would be me.
+Speaker A: and then the conceptual specification of user interface
+Speaker C: Yep.
+Speaker A: and finally trend watching.
+Speaker B: Alright. Well.
+Speaker A: Mm. 'kay. Function F_ eight it. There we go.
+Speaker B: Alright. Um I'm very excited by this one actually guys I uh had a lot of fun doing it. Components design. This is where you look at what does it take to make a remote control and what should we make our specific remote control out of. Um. So, we need to examine each element separately, but we're designing a full thing, so you wanna keep it integrated as a whole. The main elements of remote controls in general, and therefore ours as well, are the case, the buttons, the circuit board with the chip and the battery. These are all things that we had sort of addressed before, but I'm gonna take each one a little bit separately here as we figure out what they should be made of and what they should look like. The case, uh the options that I've gotten from headquarters about what we can do, um there's there's the shape of a case, we could do a flat sh a flat case, a curved case or maybe even a double double-curved case. I haven't seen any pictures of what this exactly looks like yet, just keep that in mind, but these are the options that we have from manufacturing and we can make our case out of plastic, the m the main base will be plastic, but we have all these sort of fashion and technological elements we can add in, wood, latex, titanium, rubber or other coloured types of plastic. That would be our case. Um buttons, for buttons we have um pushbuttons, which is what Real Reaction uses the most often, but we also have scror scroll wheels, which can
+Speaker A: Mm
+Speaker B: have integrated pushbuttons
+Speaker A: .
+Speaker B: , or we could go all high-tech and have an L_ L_C_D_ screen. Um circuit board and chip we can have a simple one, a regular one or an advanced one, depending on what our other needs are. And then battery I think is where things get most exciting. We're talking about long-life batteries here. Um we can we can have your sort of basic double A_ batteries, but we also have these options of um using a kinetic battery, like are used in high-tech watches, where you just have to move it a little bit to get it to power up. Um so simple movements like pushing buttons would recharge the battery. Or a solar battery, although there are slight um complications with solar batteries as in we can't use a latex case if we have a solar battery
+Speaker A: Hmm.
+Speaker B: . Or um something they only described as the type of battery you find in torches from about fifty years ago, flashlights. Not quite sure what that is, but that's the description that I received, so that's what I'm passing on to you. So those are our options. Um personal preferences that I was thinking through here's what we've been talking about all through, fashion and simplicity. So if we're going for fashion in our cases, I think that what we're gonna wanna look at is a curved or a double-curved case, probably with a variety of design elements. Maybe titanium, maybe some wood. We're gonna have to investigate that better when I get specifics of the actual materials, but that's sort of what I have in mind. And we wanna go for simplicity. Probably pushbuttons, but I'm sort of intrigued by the idea of a scroll scroll
+Speaker A: Mm
+Speaker B: wheel
+Speaker A: .
+Speaker B: , if anyone has anything any ideas on that? I mean I know the iPods and things right now have touch scroll um buttons which are exactly like what they're describing, so that might be something we wanna look into. And I'm really intrigued by the idea of a kinetic battery. Solar I don't think would be such a good idea, because how often are you sure that your remote control will get a certain amount of light. But this idea of the kinetic, that you don't have to replace, and that a simple just shaking it around will make it work, I think that that m would be a very interesting thing. But I think we'd also wanna go for e a simple chip or regular chip to keep our costs down. Uh we really only need a regular or advanced chip t if we're gonna start using an L_C_D_. So I think we want to be aware of not making things overly t technological if they don't need to be, 'cause that'll keep our manufacturing price way down. That's what I have for options. Um I'd appreciate anyone's input, but that's what I'm seeing for the future of the the look of this thing.
+Speaker D: Is double-curved like would be like two hands kind of thing?
+Speaker B: I'm not sure. I haven't received any specific
+Speaker D: Okay
+Speaker B: visuals
+Speaker D: . 'Cause I'm
+Speaker B: of
+Speaker D: imagining
+Speaker B: this yet.
+Speaker D: like double-curved is like, you know, like two sides that curve
+Speaker B: This is
+Speaker D: and
+Speaker B: what
+Speaker D: then like
+Speaker B: I'm sort
+Speaker D: one
+Speaker B: of
+Speaker D: curve would just be like a single vertical-ish kind of looking
+Speaker B: Yeah
+Speaker D: thing, but I've
+Speaker B: . I'm
+Speaker D: no idea
+Speaker B: not sure, but
+Speaker D: .
+Speaker B: I'll let you know as soon as I get any pictures
+Speaker D: Sounds
+Speaker B: .
+Speaker D: good.
+Speaker A: Yeah, I wonder
+Speaker B: I know if we do have a double-curved case, it can't have any titanium in it. But the titanium, they were quite they're marketing quite hard to us as being used in the space programme, so that could be quite interesting. Space-age remote.
+Speaker A: Mm-hmm
+Speaker B: Just all things
+Speaker A: . Just
+Speaker B: to
+Speaker A: an interesting
+Speaker B: keep in mind
+Speaker A: marketing kind of
+Speaker B: . Yeah
+Speaker A: element
+Speaker B: .
+Speaker A: .
+Speaker B: That's about all I have to do, guys. I hope I didn't go through that too quickly.
+Speaker A: Uh just a real quick question um the weight of these different elements
+Speaker B: Yeah
+Speaker A: , have
+Speaker B: , n
+Speaker A: you
+Speaker B: no
+Speaker A: no
+Speaker B: idea
+Speaker A: idea, okay
+Speaker B: , no idea
+Speaker A: .
+Speaker B: . Um I'm assuming that a kinetic battery isn't gonna take up that much weight
+Speaker A: Mm-hmm
+Speaker B: , and
+Speaker A: .
+Speaker B: that a tita titanium is very light, I know
+Speaker A: Mm-hmm
+Speaker B: , um but other than that's
+Speaker A: .
+Speaker B: really basic, I mean, that's all I have gotten so far
+Speaker A: Okay.
+Speaker B: . Alright? Any other questions?
+Speaker C: Uh-huh. Don't think so
+Speaker B: No
+Speaker C: .
+Speaker B: ? Okay.
+Speaker A: Mm 'kay
+Speaker B: I have save
+Speaker A: .
+Speaker B: this in the uh shared projects, if anyone wants to look
+Speaker A: Thank you, perfect
+Speaker B: and
+Speaker D: Thanks
+Speaker B: I have
+Speaker D: .
+Speaker A: .
+Speaker B: c considerable notes on the topic as well, if anyone needs any more information. Uh
+Speaker A: Um if you made notes yourself you can put those on our um underneath our
+Speaker B: Just in
+Speaker A: oh
+Speaker B: my notebook
+Speaker A: , uh in your book, then don't worry about
+Speaker B: , but if
+Speaker A: that
+Speaker B: anyone has any specific
+Speaker A: .
+Speaker B: questions, don't hesitate to email me or something. Alright? Uh I guess I can
+Speaker A: 'Kay now we're um concepts concepts of user interface. Yeah, um. This one's so much tighter than the other one
+Speaker B: I
+Speaker A: .
+Speaker B: know.
+Speaker A: Okay. Nope. There we go. Here you are.
+Speaker C: Jess.
+Speaker B: G oh, geez.
+Speaker C: Alright, so I'm gonna describe the the concept of the user interface of this des device. Um we've talked about uh the two essential properties of the user interface. We want it to be simple and we want it to be fashionable. Um other we've also got to remember that this is a device that serves as a useful purpose. Uh we want people to be able to use it s as a remote control, so we need to determine what the essential functions of the d of the device are and make sure that we include that we've included all of those and that we actually end up with a device that is going to be useful to people. We have a number of different choices for a design concept um and s that's that's something that that I'll show you some examples of um, but essentially we need to choose how how is this device going to work, how how what kind of model is there going to be for user interaction with this device. Uh once we've chosen a a concept for it, we can then design the features around the concept, making sure that we get all the essential functions in the device and uh the extra functions and the more advanced features. And of course we also have to make it look cool. So basically, that's what we don't want. M we don't want lots of buttons, uh complicated features. We want something that looks nice and simple. Here's a
+Speaker B: Hmm
+Speaker C: a fairly simple
+Speaker B: .
+Speaker C: device. This is an an iPod from Apple. Um I think the main thing to notice about it is it just has four buttons. It's very minimalistic in its design. Uh you use these four buttons to m to move around a range of settings on the small L_C_D_ screen. Um the thing I like about this is that it's very very quick to access the main features. Uh you can just about make out uh that the button three buttons are uh previous track, next track and play pause. They're the main the main features of the iPod, the things you will use a all the time. Um then if you want to do anything more advanced, you go into the little menu on the L_C_D_ screen and you use the buttons just to scroll around and and find the more advanced features that you want. So I think that's that's a good a good kind of model that we could have. Um here's a another example. This is uh it's an interesting idea and I think i it looks pretty cool. Um it's certainly got novelty value. Uh
+Speaker A: Mm
+Speaker C: it's
+Speaker A: .
+Speaker C: nice and colourful, it's nice and bright. Uh it's also something that you can kind of feel your way around. The buttons are are different shapes and and you can sort of yeah if you're watching T_V_ in the dark or whatever, you can work out which button's which and basically, yeah it's ith it's fun. So I I like I like this idea of just having buttons for the features that you use most often. So you'd need a few buttons to select your favourite channels. I mean most people, when they watch T_V_, they have two hundred and fifty channels on their T_V_ and they watch of 'bout four of them at the most. So, you have buttons for your favourite channel, changing the volume, which is something you do all the time when you're watching T_V_, and the button to switch it off, in case you get bored. Um other features, things like adjusting the brightness, tuning the T_V_, uh I don't know what else you do with a T_V_. Um but these are these are all necessary functions. Uh you can't have a t there's no point having a television that you can't tune or that you can't set the contrast, so we need to find a way of including these somehow. Um and one other suggestions I'd make is to in is to include in a menu system, a bit like on the iPod. So we'd either have a small L_C_D_ display on the device itself, or uh have a dis a menu display that comes up on your television and can b be controlled through the device
+Speaker B: Hmm
+Speaker C: . And
+Speaker B: .
+Speaker C: that would allow you to access access the advanced features uh whilst keeping a very small and simple set of buttons for the features that you use most often.
+Speaker A: Okay.
+Speaker B: So you'd be advocating an L_C_D_ then?
+Speaker C: I think that's that's one way to go, yes
+Speaker B: Okay
+Speaker C: . Um
+Speaker B: .
+Speaker C: I mean there are there are advantages and disadvantages if you if you have an L_C_D_ display, it's it's nice, because it's it it lets you just sort of sit there and st and control your television from your armchair.
+Speaker B: Mm-hmm.
+Speaker C: There are disadvantages, an an L_C_D_ display would have to be quite small, 'cause we're
+Speaker B: Right
+Speaker C: we're
+Speaker B: .
+Speaker C: I well we're I assume we're gonna be making quite a small device. Um it would also have to have uh a kind of backlighting in it, 'cause you ten you tend to watch
+Speaker A: Mm-hmm
+Speaker C: T_V_ in the dark
+Speaker A: .
+Speaker B: Right
+Speaker C: , but you
+Speaker B: .
+Speaker C: need to be able to see your L_D_D_ L_C_D_ display. The alternative is to have a an on-screen display on your television that you control through your remote control. Uh a bit like a bit like how they have these um digital boxes where you you press the buttons and it comes up with your this thing of watch lo what's
+Speaker A: Mm-hmm
+Speaker C: on each channel
+Speaker A: .
+Speaker C: . I mean
+Speaker B: Okay
+Speaker C: that that's
+Speaker B: .
+Speaker C: also a good idea. It's it can it does have it's problems as well, if you've got a small T_V_ and you're sitting on the other
+Speaker A: Mm
+Speaker C: side
+Speaker A: .
+Speaker C: of a room, it's hard to read the little text that comes up.
+Speaker B: Mm-hmm.
+Speaker C: Uh but that's a that's a design decision that we can make.
+Speaker B: 'Kay.
+Speaker A: I do think that um one of the important features for a remote is seeing a menu and seeing what's on. Um
+Speaker C: Yeah.
+Speaker A: and so like favourite channels is is applicable, but I think th that you do need to have some kind of function where it's um you have t you can see
+Speaker B: Well
+Speaker A: the title of the show or possibly a description of it
+Speaker B: Are you
+Speaker C: Yeah.
+Speaker A: . Like
+Speaker B: are you
+Speaker A: I
+Speaker B: tak
+Speaker A: I know I use
+Speaker D: Wait
+Speaker A: that
+Speaker D: , but is
+Speaker A: often
+Speaker D: that separate
+Speaker A: enough
+Speaker D: from what
+Speaker A: .
+Speaker D: he was saying?
+Speaker B: Yeah
+Speaker A: Well
+Speaker B: .
+Speaker A: if it if it was a L_ L_C_D_ on th on the remote, I don't know that you could f that you'd
+Speaker B: No
+Speaker A: be able to
+Speaker B: , I
+Speaker A: see
+Speaker B: think
+Speaker A: a
+Speaker B: I think we're talking menu like contrast and
+Speaker A: Okay
+Speaker B: tuning
+Speaker A: .
+Speaker B: the V_C_R_ or something if I've understood you correctly
+Speaker C: Yeah, that
+Speaker B: , rather than
+Speaker C: that
+Speaker B: menu
+Speaker C: would be one
+Speaker B: as
+Speaker C: of the
+Speaker B: what's
+Speaker C: features
+Speaker B: on
+Speaker C: , yes
+Speaker B: .
+Speaker C: .
+Speaker A: Okay
+Speaker C: But it's
+Speaker A: . 'Cause that would
+Speaker C: it's
+Speaker A: be more specifically
+Speaker C: it's
+Speaker A: a
+Speaker C: something
+Speaker A: digital
+Speaker C: to bear
+Speaker A: box
+Speaker C: in mind is that
+Speaker A: , mm-hmm.
+Speaker C: if we put a display on the remote control the c uh communication is one way, so you can't have the televisions and information back to the remote control
+Speaker B: Oh
+Speaker C: , at
+Speaker B: , good
+Speaker C: least
+Speaker B: point
+Speaker C: I
+Speaker A: Mm
+Speaker C: don't think you can
+Speaker B: .
+Speaker C: . Um
+Speaker A: .
+Speaker C: I'm not sure.
+Speaker B: Yeah.
+Speaker A: Okay, now
+Speaker D: Should
+Speaker A: we're
+Speaker D: I plug
+Speaker A: moving
+Speaker D: that
+Speaker A: on
+Speaker D: in
+Speaker A: to market
+Speaker D: ?
+Speaker A: . Marketing.
+Speaker C: Is that going on? Okay.
+Speaker D: Maybe it's just not
+Speaker C: Uh that should
+Speaker D: Is it
+Speaker C: be
+Speaker D: on
+Speaker C: alright
+Speaker D: ?
+Speaker C: , actually.
+Speaker D: Ri What F_ do you have to press, five
+Speaker A: Eight.
+Speaker D: ? I just keep pressing lots of 'em. Well, I don't know how relevant all of this gonna be. If anything, the that they gave me
+Speaker B: No
+Speaker A: Oops
+Speaker B: signal
+Speaker A: , it's not plugged in
+Speaker B: .
+Speaker A: , quite
+Speaker D: . Alright
+Speaker A: in well
+Speaker D: .
+Speaker A: enough. There we are.
+Speaker B: Oop, there we go.
+Speaker A: Mm 'kay.
+Speaker D: Oh yeah. Okay, so we're gonna look a little bit at trend watching. Basically, I was given um an executive summary that was a market investigation on remote controls that was recently conducted, and then also some fashion watchers in Paris and Milan commented on some things that are gonna be going on this year. So first um they had people they ranked um the important aspects of r remote controls, and right now i d they're saying that currently there's a functional look and feel preference, but that really, over the next year it it that's gonna be switching to fancy look and feel remotes, so that just goes back to the whole desire of our c Real Reaction company wanting to focus on fashion and so, even though we're stressing, when we're talking, we've all been talking about this like simplicity and easy to use idea, they're sort of wanting us to remember that the number one thing for everyone is that it's fancy look and feel. And as these are ranked, the top one is doubly important to the second one, which is doubly important to the third one, so
+Speaker B: Okay.
+Speaker D: just to take that weight into account. The second thing that was mentioned as important was the technological innovations. That would be like if we use something like the space material or the L_C_D_ screen, things like that. And then ease of use was the third most important, whi so really, no matter what, we need to focus the most on fancy look and feel, according to this. I don't know how much we agree with that. And then the fashion watch talks about that this year's top trend for clothes, shoes and furniture is fruits and vegetables and tha that there's a preference
+Speaker A: S sweet
+Speaker D: for spongy
+Speaker A: .
+Speaker D: , tight material. And so that brings us to my personal preferences. Who wants a spongy remote or one with fruit and vegetable padding. Personally, I don't really think that I want one that's gonna go out of style or go stale, excuse the pun, um in a year, so even though this is coming from us as, you know, trend watch, market research, I don't know how much of it we necessarily wanna take away. Also, considering that the d research b has been carried out by Real Reaction, I'm a little hesitant as to like, how these questions may have been worded, and if necessarily this whole fashion to technology y edas ease of use is necessarily the right ranking. Personally, like I might reverse it, but if we're working for this company then I guess no matter what, we have to stress fashion the most. But it
+Speaker B: Mm.
+Speaker D: doesn't necessarily need to be a spongy material
+Speaker B: That
+Speaker D: .
+Speaker B: there's all kinds of scope for imagination in that one though.
+Speaker D: Yeah. I don't have a lot of notes to share if you want them, that pretty much sums it up. So yeah.
+Speaker A: Okay, do we have any s some questions for this, let's
+Speaker D: Yeah
+Speaker A: see um
+Speaker D: , what can
+Speaker A: .
+Speaker D: I possibly enlighten on?
+Speaker A: Um do you have any ideas how to possibly use these? Um how to how to use a fruit or vegetable or um or the spongy material at all? Like could we make a s like could we make a spongy remote? It would be easier
+Speaker B: If
+Speaker A: on
+Speaker B: it's
+Speaker A: the hands
+Speaker B: latex
+Speaker A: .
+Speaker B: if it's latexy
+Speaker A: It's kind of
+Speaker B: Um
+Speaker A: and then it
+Speaker B: , mean
+Speaker C: A kind of
+Speaker A: we
+Speaker C: thing
+Speaker A: would have to
+Speaker C: that
+Speaker A: find a way to protect like the chip and all that, I dunno
+Speaker B: An
+Speaker A: . But
+Speaker B: uh I if th my understanding of a latex case is that it's in fact hard to protect stuff inside, but that
+Speaker A: Mm-hmm
+Speaker B: it's covered
+Speaker A: .
+Speaker B: with the latex, which is spongier and softer on your hands. It's there's something to be said, I mean we we got that thing earlier from you about um not wanting it to R_ R_ repetitive stress injuries
+Speaker A: Mm-hmm
+Speaker B: and
+Speaker D: Mm-hmm
+Speaker B: things
+Speaker D: .
+Speaker A: .
+Speaker C: Yeah.
+Speaker B: and and Yeah
+Speaker D: Yeah, so something, m
+Speaker B: , something
+Speaker D: m instead of
+Speaker B: grippable
+Speaker D: a necess
+Speaker B: , I mean
+Speaker D: yeah
+Speaker B: we don't
+Speaker D: , grip
+Speaker B: we don't
+Speaker D: , I'm thinking
+Speaker B: we don't wanna go
+Speaker D: grip
+Speaker B: spongy
+Speaker D: more than
+Speaker B: , maybe
+Speaker D: like sinking into your hands
+Speaker C: Yeah
+Speaker D: , you know, i and I
+Speaker C: . Yeah
+Speaker D: think
+Speaker C: .
+Speaker D: I'm envisioning more like
+Speaker B: . Yeah.
+Speaker D: , you know, the material that you have when you sit on like a bicycle, so
+Speaker A: Mm-hmm
+Speaker D: that it doesn't
+Speaker A: .
+Speaker D: hurt when
+Speaker B: Mm-hmm
+Speaker D: you're
+Speaker B: .
+Speaker D: sitting down for a long time, like I'm imagining that sort of thing, I don't know what th that
+Speaker B: Yeah
+Speaker D: material's
+Speaker B: , I think
+Speaker D: called
+Speaker B: that given
+Speaker D: .
+Speaker B: the list of materials I w I was forwarded it's that seems doable. could we go in fruit and vegetable colours? We could colour-co-ordinate
+Speaker A: F for
+Speaker B: them
+Speaker A: sure, or maybe
+Speaker B: , li
+Speaker A: like um couple main ones being like, I dunno, lemons or strawberries or something
+Speaker B: The buttons
+Speaker A: .
+Speaker B: could be fruit-shaped
+Speaker A: Could they be smelly?
+Speaker C: I
+Speaker B: . Oh
+Speaker D: Oh God
+Speaker C: Is it supposed
+Speaker D: .
+Speaker C: to be shaped like a vegetable? Uh
+Speaker A: I
+Speaker C: like
+Speaker A: don't
+Speaker C: uh
+Speaker A: know
+Speaker C: I dunno, like
+Speaker A: .
+Speaker C: uh carrots or something.
+Speaker B: well it's
+Speaker A: Or
+Speaker B: quite easy
+Speaker A: carrot
+Speaker B: to s
+Speaker A: shaped
+Speaker B: shape thing
+Speaker A: , mm
+Speaker B: like carrot isn't it
+Speaker A: .
+Speaker C: Maybe
+Speaker B: ? Or maybe the
+Speaker C: , or
+Speaker B: buttons could be shaped
+Speaker A: Like large
+Speaker B: like different
+Speaker A: button
+Speaker B: fruits
+Speaker A: , that's what I was thinking of, yeah
+Speaker B: .
+Speaker A: .
+Speaker D: What about the idea of like a round remote? Instead of like a vertical up and down one. Like
+Speaker C: Kind
+Speaker D: in
+Speaker C: of
+Speaker D: terms
+Speaker C: like a
+Speaker D: of
+Speaker C: potato
+Speaker D: holding it
+Speaker C: .
+Speaker D: . Like that's a f shape
+Speaker B: be yeah
+Speaker D: of a fruit
+Speaker B: . It'd
+Speaker D: . Just
+Speaker A: Might
+Speaker D: to
+Speaker A: would you
+Speaker D: tie
+Speaker C: Yeah
+Speaker A: think you
+Speaker D: it
+Speaker C: .
+Speaker A: you
+Speaker D: in a little
+Speaker A: do
+Speaker D: .
+Speaker A: you think you'd be able to hold it? 'Cause I think the reason they're long
+Speaker B: be harder
+Speaker A: is
+Speaker B: to f bu uh buttons
+Speaker A: yeah.
+Speaker B: I think. It'd be harder to
+Speaker C: Depends
+Speaker B: press button
+Speaker A: Harder to
+Speaker B: .
+Speaker A: push
+Speaker C: . When you
+Speaker A: .
+Speaker C: when you use a remote, do you press the buttons with your thumb, usually?
+Speaker D: Yeah
+Speaker C: Or your fingers
+Speaker D: .
+Speaker C: ?
+Speaker B: Um
+Speaker A: I usually hold it in one hand. Maybe
+Speaker C: Or maybe
+Speaker B: I
+Speaker C: you want something that's shaped like a mobile phone, so you you hold it in one hand, and you press the buttons
+Speaker B: Yeah
+Speaker A: But then
+Speaker C: with
+Speaker A: the buttons
+Speaker C: your thumb
+Speaker A: would
+Speaker B: , that's
+Speaker A: have to
+Speaker C: .
+Speaker A: be very small
+Speaker B: ts how I tend to do it.
+Speaker D: Yeah
+Speaker A: . Don't
+Speaker D: , 'cause
+Speaker A: you think
+Speaker B: No
+Speaker D: otherwise
+Speaker B: just
+Speaker A: ?
+Speaker D: your
+Speaker B: thumb-sized
+Speaker D: fingers can't move around
+Speaker B: . Jus
+Speaker D: . But
+Speaker A: But
+Speaker D: I like
+Speaker A: I mean
+Speaker D: i
+Speaker A: in order to get to all of them
+Speaker C: Yeah
+Speaker A: , you know.
+Speaker C: .
+Speaker B: Yeah.
+Speaker A: They would have to be within
+Speaker C: Maybe
+Speaker A: a certain amount
+Speaker B: That's
+Speaker A: of
+Speaker C: . But
+Speaker B: true
+Speaker A: space
+Speaker C: if you've only
+Speaker B: .
+Speaker A: with
+Speaker C: got
+Speaker A: each other
+Speaker C: like
+Speaker A: .
+Speaker C: four or five buttons anyway, then it's it's not
+Speaker B: Right
+Speaker C: so
+Speaker B: .
+Speaker C: much a problem, perhaps
+Speaker B: I
+Speaker C: .
+Speaker B: When I'm when I'm pressing buttons on my iPod, that's how I do it, hold it and press
+Speaker A: Mm-hmm
+Speaker B: the
+Speaker C: So
+Speaker B: four
+Speaker C: you hold it
+Speaker A: .
+Speaker C: in one hand
+Speaker B: . Yeah
+Speaker C: and you
+Speaker B: .
+Speaker C: press you press the buttons
+Speaker B: Yeah
+Speaker A: Mm-hmm
+Speaker C: with
+Speaker B: , or
+Speaker C: your thumb
+Speaker B: in
+Speaker A: .
+Speaker B: and use
+Speaker C: and
+Speaker B: my thumb or my pointer finger on the touch scroll wheel.
+Speaker C: And
+Speaker D: I
+Speaker C: you find
+Speaker D: love
+Speaker C: that works
+Speaker D: the idea
+Speaker C: quite well
+Speaker D: of
+Speaker C: ?
+Speaker D: the
+Speaker B: Yeah
+Speaker A: Mm-hmm
+Speaker D: wheel like
+Speaker A: .
+Speaker D: the iPod
+Speaker C: Is
+Speaker D: . 'Cause
+Speaker C: that
+Speaker D: th
+Speaker C: The button on an iPod, is it what is it, is it just four buttons or is it
+Speaker D: It's
+Speaker C: li
+Speaker D: like
+Speaker C: more
+Speaker D: five
+Speaker C: like
+Speaker A: It's a
+Speaker C: a
+Speaker A: scroll
+Speaker C: scroll
+Speaker D: , 'cause
+Speaker C: thing
+Speaker D: there's
+Speaker B: It
+Speaker A: , yeah
+Speaker D: one
+Speaker B: wel
+Speaker A: , it's
+Speaker D: in the
+Speaker A: a
+Speaker D: middle
+Speaker C: ?
+Speaker A: wheel
+Speaker B: well
+Speaker D: .
+Speaker A: .
+Speaker B: yeah, it would I mean each version of it has been a little bit different
+Speaker A: The one I have
+Speaker B: , but
+Speaker A: doesn't have the four on i like
+Speaker B: Oh yeah
+Speaker A: around
+Speaker B: , you had
+Speaker A: it
+Speaker B: one
+Speaker A: , I don't
+Speaker B: of the
+Speaker A: think
+Speaker B: in-between
+Speaker A: .
+Speaker B: ones, when they weren't doing that anymore. Ts
+Speaker C: Right
+Speaker B: and you
+Speaker C: .
+Speaker B: press the centre button, that's that's
+Speaker C: Oh
+Speaker B: your all-purpose
+Speaker C: , I see
+Speaker B: select
+Speaker C: , right, yeah
+Speaker B: button right there.
+Speaker C: . Oh, okay
+Speaker B: Since it's the
+Speaker C: . Yeah
+Speaker B: one
+Speaker C: , that's
+Speaker B: in the
+Speaker C: quite
+Speaker B: centre
+Speaker C: a good
+Speaker B: that's
+Speaker C: design
+Speaker B: not marked
+Speaker C: .
+Speaker B: , yeah.
+Speaker D: I think why it would be good for us is 'cause like you could have the same wheel sort of effect for like channel flipping and then the other
+Speaker B: Yeah
+Speaker D: one could
+Speaker B: .
+Speaker D: be like for volume. Like just the idea of like those so few buttons
+Speaker B: Uh
+Speaker D: for main
+Speaker B: uh t
+Speaker D: things, but then how you could go back to the menu and like, I dunno if we would want it on the screen there or on the actual T_V_. I kind of am wanting
+Speaker B: Yeah
+Speaker D: to say
+Speaker B: .
+Speaker D: on the T_V_, 'cause if you're changing
+Speaker B: Hmm
+Speaker D: the
+Speaker B: .
+Speaker D: brightness, don't you wanna see it happening, kind
+Speaker A: Mm
+Speaker D: of
+Speaker C: Yeah.
+Speaker A: .
+Speaker B: Yeah.
+Speaker D: ? And then
+Speaker B: Yeah, I
+Speaker D: you
+Speaker B: think
+Speaker D: could still
+Speaker B: an
+Speaker D: have
+Speaker B: L_C_D_
+Speaker D: that available
+Speaker B: screen
+Speaker D: .
+Speaker B: might be good in theory, but not as useful
+Speaker C: I think
+Speaker B: in
+Speaker C: it
+Speaker B: practice
+Speaker C: could be difficult
+Speaker B: .
+Speaker C: in practice, yeah
+Speaker B: Yeah.
+Speaker C: . Also z yeah, 'cause you would be z looking down at the L_C_D_ screen
+Speaker D: Mm-hmm
+Speaker C: , than
+Speaker B: Right
+Speaker C: back up
+Speaker B: .
+Speaker C: at your T_V_ and
+Speaker D: . Mm-hmm.
+Speaker C: people
+Speaker B: Um
+Speaker C: don't wanna do that.
+Speaker A: Okay um
+Speaker B: Oh we
+Speaker A: we
+Speaker B: probably have
+Speaker A: have
+Speaker B: to get going, don't
+Speaker A: we've
+Speaker B: we
+Speaker A: about fifteen
+Speaker B: ?
+Speaker A: minutes left, so I'm I'm gonna
+Speaker D: Uh-huh
+Speaker A: continue with
+Speaker D: .
+Speaker A: my pres presentation. Um I've one more slide before we close, but in that slide is when we need to make decisions about this these kinds of things, so I'll just
+Speaker B: 'Kay.
+Speaker A: bring that up and show you all before we move on. Um
+Speaker D: If I get
+Speaker B: Could
+Speaker D: any more information of fruits and vegetables
+Speaker B: Could we
+Speaker D: , I'll let
+Speaker B: uh
+Speaker D: you know
+Speaker B: could we have
+Speaker D: .
+Speaker B: changeable covers like for your mobile
+Speaker C: Like
+Speaker B: ? In different
+Speaker C: , to
+Speaker B: fruit
+Speaker C: make
+Speaker B: and
+Speaker C: it
+Speaker B: vegetable
+Speaker C: different fruits
+Speaker B: colours, yeah.
+Speaker C: . Yeah, it's possible
+Speaker A: Yeah
+Speaker C: .
+Speaker A: , and then like the the covers could be spongy latex
+Speaker B: Exactly
+Speaker A: wherea but the
+Speaker B: .
+Speaker A: actual model could be titanium.
+Speaker B: And you could co-ordinate with your house or whatever
+Speaker C: I
+Speaker B: . All
+Speaker C: think
+Speaker B: these
+Speaker C: maybe
+Speaker B: options.
+Speaker C: th the packaging, it should be like a lemon and the the packaging is like the peel. So
+Speaker B: Ooh
+Speaker C: instead of opening the box
+Speaker B: .
+Speaker C: you just kind of peel it, and the remote control's inside.
+Speaker D: Well, there we
+Speaker B: Oh
+Speaker D: go
+Speaker C: Don't know
+Speaker A: Ah hmm
+Speaker D: . The
+Speaker C: .
+Speaker A: hmm
+Speaker D: iPod packaging
+Speaker B: .
+Speaker A: hmm
+Speaker D: is me
+Speaker A: .
+Speaker D: like was so that was like half the fun. It's
+Speaker B: Yeah
+Speaker D: like the
+Speaker B: .
+Speaker D: way it all comes all cute.
+Speaker B: Mm
+Speaker D: Lemons
+Speaker B: . Options.
+Speaker D: ?
+Speaker A: Okay, um components concept. Energy, chip
+Speaker B: Uh-hu oh
+Speaker A: on print
+Speaker B: , oh
+Speaker A: .
+Speaker B: yes. Right
+Speaker A: G
+Speaker B: , I had sort of skipped over that hoping it wouldn't get be necessary but um
+Speaker A: That's th th this is the agenda they gave me. So
+Speaker B: Alright
+Speaker A: can you just explain
+Speaker B: , so
+Speaker A: what that
+Speaker B: um
+Speaker A: is real quick?
+Speaker B: decisions, what the okay deci decisions on energy I'm thinking is based on the battery
+Speaker A: Mm-hmm
+Speaker B: . Um
+Speaker A: .
+Speaker B: I dunno, what do people think about this kinetic battery idea?
+Speaker A: I think it's awesome. I
+Speaker B: Am
+Speaker A: think
+Speaker B: I
+Speaker A: it's really cool.
+Speaker B: Yeah.
+Speaker D: Yeah, I mean, it would t totally take care of our problem of not wanting to change batteries.
+Speaker B: Yeah.
+Speaker C: Yeah, um I think it's good, as as long as we consider the the cost and the uh how reliable it is, but
+Speaker B: Right
+Speaker C: as far
+Speaker B: , I haven't
+Speaker C: as I know
+Speaker B: gotten
+Speaker C: , the technology
+Speaker B: any
+Speaker C: is good.
+Speaker D: Costs
+Speaker B: yeah
+Speaker D: .
+Speaker B: , any more information on cost other than it's more expensive than a regular battery, but um
+Speaker D: But over time
+Speaker B: but if we're using a an i a cheaper chip, then it'll even out, I think. Um circuit boards. Um yeah, I got a whole bunch of information on how circuit boards are produced. They're they're thin fibreglass with copper wires etched on to them, and di I think they're quite easily printed on by machine, which is chip on print is where the machine prints on the wires and solders it all together for us. I don't really know what to tell you as far as decisions. I wasn't really given any options, I was just given that this is how they're done.
+Speaker A: Okay
+Speaker B: Um
+Speaker A: .
+Speaker B: yeah, I can't can't really tell you. I can I can tell you a whole lot about how it works. But I don't know any decisions on
+Speaker A: If they're if they're really options.
+Speaker B: Yeah. I'm sorry, I did
+Speaker A: Okay
+Speaker C: Al
+Speaker A: .
+Speaker B: f
+Speaker C: all circuit boards are pretty much the same, I think. Uh it's fairly fairly standard
+Speaker B: Yeah.
+Speaker C: .
+Speaker A: Um okay, then we'll move on to the case. Um oh bu I guess maybe if we decided on like a simple, a regular, or an advanced
+Speaker B: Right
+Speaker A: chip
+Speaker B: . Well
+Speaker A: , maybe
+Speaker B: okay
+Speaker A: .
+Speaker B: , here's the here's the thing on the chips that I that I got. Um simple, regular, advanced chip on print. The chip on print includes an infrared sensor, so we don't have to worry about that. Um, 'kay, the pushbutton if we're gonna have pushbuttons, they require a simple chip, but a scroll wheel requires a regular chip, and an L_C_D_ requires advanced. Do we want a scroll wheel, or do we just want pushbuttons?
+Speaker C: Um I don't think we ne really need the scroll whe wheel. I mean it might be nice for changing the volume
+Speaker B: Oh
+Speaker A: It would
+Speaker C: . Uh
+Speaker A: be
+Speaker B: .
+Speaker A: nice for changing
+Speaker C: but
+Speaker A: the volume, but I don't know how useful it'd be for changing the channel
+Speaker C: I don't
+Speaker A: . 'Cause
+Speaker C: think
+Speaker A: you
+Speaker C: it
+Speaker A: don't
+Speaker C: would
+Speaker D: Yeah
+Speaker A: have
+Speaker D: , it's
+Speaker C: really
+Speaker A: control
+Speaker C: work
+Speaker D: a
+Speaker A: over
+Speaker C: .
+Speaker A: numbers or
+Speaker C: Yeah, you
+Speaker B: Yeah
+Speaker C: really need buttons
+Speaker B: , th
+Speaker C: for
+Speaker B: it'd
+Speaker C: changing
+Speaker B: be
+Speaker C: a channel.
+Speaker B: it'd be handy for going through if there was an on-screen menu of your channel choices
+Speaker D: But
+Speaker B: , than
+Speaker D: if
+Speaker B: you
+Speaker D: you
+Speaker B: can
+Speaker C: Yeah
+Speaker B: scroll
+Speaker C: .
+Speaker D: c if you
+Speaker B: down
+Speaker D: could scroll
+Speaker B: on the scroll
+Speaker D: through the
+Speaker B: .
+Speaker D: channels, and then
+Speaker B: Yeah
+Speaker D: the volume
+Speaker B: .
+Speaker D: would just
+Speaker A: We have
+Speaker D: be
+Speaker A: five minutes left for the meeting, so
+Speaker D: and the volume would just
+Speaker A: .
+Speaker D: be like the same way
+Speaker B: Yeah
+Speaker D: , forward
+Speaker B: .
+Speaker D: and backward as I'm just thinking like it would make it much like sleeker sort of looking
+Speaker B: Yeah.
+Speaker D: . And
+Speaker C: Yeah
+Speaker D: otherwise
+Speaker C: .
+Speaker D: , no matter how may buttons we have, we're gonna have like, you know, black with red sticking out and th no it's gonna inevitably sort of start looking like
+Speaker C: Yeah
+Speaker D: those
+Speaker C: .
+Speaker D: group of sort of ugly ones that we saw stacked up.
+Speaker B: Hmm.
+Speaker A: So, have a scroll for volume?
+Speaker B: F or for all those secret
+Speaker A: F
+Speaker B: functions? When you get on the on-screen menu of all your functions that your remote could do for you without the buttons and you could have a scroll wheel to go through those menus.
+Speaker C: I think yeah, I think a scroll wheel would be nice, but it's not necessary
+Speaker B: Right
+Speaker C: . Um
+Speaker B: . So we could either go with a simple or a regular chip, depending and maybe we could table that decision for later.
+Speaker A: Um
+Speaker B: I don't know
+Speaker A: .
+Speaker B: .
+Speaker A: I think w well I think when we go on to the une userface, we're gonna have to decide the interface we're gonna have to decide
+Speaker B: Okay
+Speaker A: um
+Speaker B: .
+Speaker A: whether we're gonna have a scroll or not.
+Speaker B: Well, let's think about that while we talk about the case
+Speaker A: Okay, let's do
+Speaker B: .
+Speaker A: case.
+Speaker B: Uh I'm kinda liking the idea of latex, if if spongy
+Speaker C: Yeah.
+Speaker B: is the in thing.
+Speaker A: I'm a little um I'm a little hesitant about it, because I'm worried about protecting the stuff on the inside.
+Speaker B: Okay.
+Speaker A: Um
+Speaker D: Oh could it be hard, and then
+Speaker B: Uh yeah
+Speaker D: something around
+Speaker B: , everything
+Speaker D: it
+Speaker B: I've
+Speaker D: ?
+Speaker A: Yeah, I would be more okay with like a titanium actual thing and then maybe
+Speaker B: N oh
+Speaker A: like
+Speaker B: wha
+Speaker A: a mobile phone
+Speaker B: what I've
+Speaker A: kind of thing
+Speaker B: what I've
+Speaker A: .
+Speaker B: seen, just not related to this
+Speaker A: Mm-hmm
+Speaker B: , but of
+Speaker A: .
+Speaker B: latex cases before, is that there's uh like a hard plastic inside, and it's just covered with the latex
+Speaker A: Okay.
+Speaker B: . Not too thick a layer
+Speaker A: Mm-hmm
+Speaker B: of latex, just
+Speaker A: .
+Speaker B: enough to be grippable
+Speaker A: Okay
+Speaker B: , like bike
+Speaker A: .
+Speaker B: handles or or anything that you've seen like that. The inside is hard. I don't think we need to worry about protecting
+Speaker A: Ge o
+Speaker B: the circuit board, I think that that's done for us.
+Speaker A: Okay
+Speaker C: 'Kay. Yeah.
+Speaker A: . So we uh we do want latex.
+Speaker C: Yeah.
+Speaker B: Yeah.
+Speaker A: Okay. Latex. Um and probably in colours, maybe fruity, vegetable colours.
+Speaker B: Yeah.
+Speaker A: Fruity colours. Okay um let's go to the ufe user interface then we'll come back to the chip I suppose.
+Speaker B: Oh and we want a curved case, yeah? Or a double-curved?
+Speaker A: Well, we don't really know what the difference is, right?
+Speaker D: I'm thinking curved of some sort
+Speaker A: Yeah.
+Speaker B: Yeah
+Speaker C: Yeah
+Speaker D: .
+Speaker B: , okay
+Speaker C: .
+Speaker B: . We don't really know what the difference
+Speaker A: Um okay, interface, the type and the supplements. So
+Speaker C: Um
+Speaker A: push or scroll, right
+Speaker C: Yep
+Speaker A: ? Or both?
+Speaker C: . Um And I think if we wanna keep our costs down, we should just go for pushbuttons, 'cause then we can have a a simple chip and it's simpler, it's it's cheaper to make pushbuttons than it is a scroll button
+Speaker B: Good point
+Speaker C: . So
+Speaker B: .
+Speaker C: in terms
+Speaker A: Mm-hmm
+Speaker C: of uh
+Speaker A: .
+Speaker C: in terms of uh economics it's probably better to have pushbuttons.
+Speaker A: And if we had a sc an on-screen um kind of thing that you could scroll through, like you can use your buttons to scroll through things
+Speaker C: Yeah, yeah, it's uh
+Speaker A: . I think
+Speaker C: it's
+Speaker A: that
+Speaker C: it's fairly simple.
+Speaker A: yeah. For channel surfing I think a scroll an actual like an iPod's kind of scroll thing would be too fast
+Speaker B: Yeah
+Speaker A: , I dunno.
+Speaker B: . I say pushbuttons at least unless we get any information but I have no idea how much more expensive a scroll wheel is than than a pushbutton, but it's gotta be some more expensive, so
+Speaker C: Yeah
+Speaker B: I
+Speaker C: .
+Speaker B: think it might be better to put our money into the stuff like the kinetic battery and the cool case
+Speaker A: Mm-hmm
+Speaker C: Yeah
+Speaker B: because
+Speaker A: . Is that okay
+Speaker C: . Interesting
+Speaker A: with you
+Speaker C: .
+Speaker A: ? How you feeling
+Speaker D: Yeah
+Speaker A: ?
+Speaker D: . And let's like see if we get anything else. I mean I'm not like hard-sold on the scroll wheel, it's more just to give it a different kind of look
+Speaker A: Mm-hmm
+Speaker D: , but if it's gonna
+Speaker A: .
+Speaker D: be in a latex type thing
+Speaker A: It might
+Speaker D: and that's
+Speaker A: be cool
+Speaker D: gonna look
+Speaker A: enough
+Speaker D: cool, then that's
+Speaker A: .
+Speaker D: probably gonna have a bigger impact than the scroll wheel.
+Speaker B: Yeah.
+Speaker A: Okay, so we're gonna go with um type pushbuttons
+Speaker C: Yep.
+Speaker A: , and then supplements, how are we gonna do that?
+Speaker C: Uh what do you mean by supplements, exactly?
+Speaker A: Um I assume that's what else we're gonna like h ha the um the additional buttons we can use.
+Speaker C: Um
+Speaker B: Oh
+Speaker A: So we're
+Speaker B: .
+Speaker A: gonna have like a menu button
+Speaker C: Yep
+Speaker A: , so that
+Speaker C: .
+Speaker A: we can access on-screen things
+Speaker C: Yeah.
+Speaker A: then? Okay, um
+Speaker B: Alright
+Speaker A: so
+Speaker C: Um
+Speaker B: .
+Speaker A: we're
+Speaker C: in
+Speaker A: doing an on-screen menu
+Speaker B: So what
+Speaker A: that
+Speaker B: are
+Speaker A: we
+Speaker C: Yeah
+Speaker A: can
+Speaker B: what
+Speaker C: .
+Speaker A: scroll
+Speaker B: are our
+Speaker A: through
+Speaker B: buttons
+Speaker A: .
+Speaker B: gonna be? On off
+Speaker C: On off, uh volume, favourite channels, uh
+Speaker B: So like one
+Speaker C: and
+Speaker B: through
+Speaker C: menu
+Speaker B: five, or
+Speaker C: . Yeah
+Speaker D: Like a
+Speaker C: , yeah
+Speaker D: radio
+Speaker C: about
+Speaker D: type sorta situation
+Speaker C: yeah like yeah
+Speaker D: ?
+Speaker C: , a bit like radio presets. Um
+Speaker A: Pre-set channels and then we're gonna need um numbers one through zero, right
+Speaker C: Uh we
+Speaker A: ?
+Speaker C: wouldn't even need
+Speaker B: No
+Speaker C: the numbers
+Speaker B: .
+Speaker C: . I think maybe numbers seems is kind of
+Speaker A: Well
+Speaker C: old-fashioned
+Speaker A: , but in order to pre-set
+Speaker C: .
+Speaker A: a cha oh I guess you can just hold it down
+Speaker C: Yeah
+Speaker A: when you get
+Speaker C: , yeah
+Speaker A: to one
+Speaker C: , you can just
+Speaker B: Mm
+Speaker A: when
+Speaker B: .
+Speaker A: you're scrolling through
+Speaker C: and you
+Speaker A: .
+Speaker C: need some kind of, I dunno, sort of up down kind of button
+Speaker B: Yeah
+Speaker C: , but
+Speaker B: , up
+Speaker C: the volume
+Speaker B: down
+Speaker C: control
+Speaker B: .
+Speaker C: could double for that, for example.
+Speaker A: Mm-hmm. Okay, um finishing the meeting now. Um our next meeting starts in thirty minutes, um you each have things to do, look and feel design, user interface design, product evaluation, and you two are going to work together on a prototype using modelling clay. You'll get specific
+Speaker B: Ooh
+Speaker A: instructions
+Speaker C: Cool
+Speaker A: from your personal coach.
+Speaker D: Wow.
+Speaker A: Um did we decide on a chip
+Speaker C: .
+Speaker B: .
+Speaker A: ? Let's go with a simple chip
+Speaker B: Simple chip
+Speaker C: Yep
+Speaker A: ? Okay
+Speaker B: .
+Speaker C: .
+Speaker A: . We are done. Thank you everyone. Oh I di these are already in our shared folder
+Speaker B: Okay, cool
+Speaker A: , so
+Speaker B: .
+Speaker A: .
+Speaker B: Clay
+Speaker C: Clay. I wasn't expecting that
+Speaker B: .
+Speaker C: .

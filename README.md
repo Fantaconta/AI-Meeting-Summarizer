@@ -31,14 +31,20 @@ curl localhost:8000/meetings/1/status
 
 ## Sample meetings
 
-`samples/` holds 5 meetings from the AMI corpus (Hugging Face `edinburghcstr/ami`, ihm test split, CC BY 4.0): EN2002a-d and ES2004b, about 3 hours in total. Each has an MP3 and the corpus's human reference transcript. `scripts/fetch_ami.py` rebuilds them (mixes the per-speaker segments into one recording).
+`samples/` holds 5 meetings from the [AMI corpus](https://groups.inf.ed.ac.uk/ami/corpus/) (CC BY 4.0), downloaded directly from the AMI site by `scripts/fetch_ami.py`: ES2002b, ES2005b, ES2008c, ES2011a and ES2014b (about 2.5 hours). Each has:
+
+- `<id>.mp3`: the headset-mix recording
+- `<id>.txt`: reference transcript built from AMI's manual word annotations
+- `<id>.human.json`: AMI's official human abstractive summary, decisions and actions
+
+AMI actions name roles ("the industrial designer will..."), not people, so owner accuracy is only scored where a reference lists an owner. To use other meetings: `python scripts/fetch_ami.py --meetings ES2003a IS1001a`.
 
 ## Evaluation
 
-`python -m eval.evaluate samples/` runs the LLM on each `samples/<name>.txt` transcript and scores it against `samples/<name>.human.json` (summary token-F1, action-item recall/precision, owner accuracy), writing misses to `eval/report.json`. `samples/example_standup.*` shows the format.
+`python -m eval.evaluate samples/` runs the LLM on each `samples/<name>.txt` transcript and scores it against `<name>.human.json`: summary token-F1, decision recall, action-item recall/precision (fuzzy match) and owner accuracy. Misses go to `eval/report.json` so the prompt in `app/summarize.py` can be refined. `samples/example_standup.*` shows a reference with owners.
 
 ## Status and known gaps
 
 - Tested: API, status tracking, retries, JSON parsing and scoring (`pytest`, LLM mocked).
 - **Not yet run end to end:** Whisper on the AMI audio and the real LLM calls (the build environment had no Ollama server or Whisper model download).
-- **Human summaries still needed:** the HF AMI dataset has transcripts only. Write `ami_*.human.json` files (or take AMI's official abstractive summaries) before running the evaluation, then refine the prompt in `app/summarize.py` from the recorded misses.
+- The evaluation has not been run yet: it needs your Ollama model. Run it, read `eval/report.json`, and refine the prompt.
