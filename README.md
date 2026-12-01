@@ -16,11 +16,13 @@ audio -> Whisper (chunked) -> Gemini -> PostgreSQL -> FastAPI
 | Background processing | `app/pipeline.py` |
 | Evaluation on 5+ meetings | `eval/evaluate.py` + `samples/` |
 | Architecture diagram | `docs/architecture.md` |
+| Web front end | `app/static/index.html`, served at `/` by the backend |
 
 ## Repository layout
 
 ```
 app/                 FastAPI backend (main, models, db, pipeline, transcribe, summarize, schemas, config)
+app/static/          web front end (single HTML page, no build step)
 eval/                evaluation script (scores output against human summaries)
 samples/             5 AMI meetings: .mp3 audio, .txt reference transcript, .human.json official summary
 scripts/fetch_ami.py downloads AMI meetings + summaries from the AMI corpus site
@@ -39,8 +41,10 @@ Needs Python 3.10+, ffmpeg and Docker.
 cp .env.example .env              # put your GEMINI_API_KEY in .env
 docker compose up -d              # PostgreSQL, schema auto-loaded
 pip install -r requirements.txt
-uvicorn app.main:app --reload     # docs at http://localhost:8000/docs
+uvicorn app.main:app --reload     # web app at http://localhost:8000 , API docs at /docs
 ```
+
+Open http://localhost:8000 for the web app: upload a recording or paste a transcript, watch the status update live, search meetings by text or owner, read the summary, decisions, action items and transcript, and retry failed jobs.
 
 | Method | Path | Purpose |
 | --- | --- | --- |

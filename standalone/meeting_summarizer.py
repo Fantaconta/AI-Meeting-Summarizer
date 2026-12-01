@@ -307,7 +307,7 @@ def create_app():
             like = f"%{q}%"
             stmt = stmt.where(or_(Meeting.summary.ilike(like), Meeting.transcript.ilike(like), Meeting.title.ilike(like)))
         if owner:
-            stmt = stmt.join(ActionItem).where(ActionItem.owner.ilike(owner)).distinct()
+            stmt = stmt.join(ActionItem).where(ActionItem.owner.ilike(f"%{owner}%")).distinct()
         return db.scalars(stmt).all()
 
     @app.post("/meetings/{meeting_id}/retry", response_model=MeetingStatus, status_code=202)

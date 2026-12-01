@@ -33,6 +33,7 @@ def test_upload_transcript_and_fetch(client):
     assert body["action_items"][0]["owner"] == "Ben"
     assert body["decisions"][0]["text"] == "Move release to Monday"
     assert client.get("/meetings", params={"owner": "ben"}).json()[0]["id"] == mid
+    assert client.get("/meetings", params={"owner": "en"}).json()[0]["id"] == mid  # partial match
 
 
 def test_requires_input(client):
@@ -91,3 +92,9 @@ def test_scoring_decisions_without_owners():
 def test_gemini_provider_is_default():
     from app.config import settings
     assert settings.llm_provider == "gemini"
+
+
+def test_frontend_is_served(client):
+    r = client.get("/")
+    assert r.status_code == 200 and "AI Meeting Summarizer" in r.text
+    assert client.get("/meetings").status_code == 200  # API routes still win over the static mount

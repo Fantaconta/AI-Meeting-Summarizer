@@ -2,6 +2,7 @@ import shutil
 import uuid
 from pathlib import Path
 
+from fastapi.staticfiles import StaticFiles
 from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException, UploadFile
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
@@ -68,7 +69,7 @@ def search_meetings(q: str | None = None, owner: str | None = None, db: Session 
         like = f"%{q}%"
         stmt = stmt.where(or_(Meeting.summary.ilike(like), Meeting.transcript.ilike(like), Meeting.title.ilike(like)))
     if owner:
-        stmt = stmt.join(ActionItem).where(ActionItem.owner.ilike(owner)).distinct()
+        stmt = stmt.join(ActionItem).where(ActionItem.owner.ilike(f"%{owner}%")).distinct()
     return db.scalars(stmt).all()
 
 
@@ -83,3 +84,7 @@ def retry(meeting_id: int, background: BackgroundTasks, db: Session = Depends(ge
     db.commit()
     background.add_task(pipeline.process_meeting, meeting.id)
     return meeting
+
+
+# Web front end (app/static/index.html), served at "/". Mounted last so API routes win.
+app.mount("/", StaticFiles(directory=Path(__file__).parent / "static", html=True), name="static")
