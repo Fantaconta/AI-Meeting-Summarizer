@@ -5,11 +5,14 @@ Backend pipeline that turns meeting audio into a transcript, summary, decisions 
 ## Run it
 
 ```bash
-cp .env.example .env            # add ANTHROPIC_API_KEY
+ollama pull llama3.1:8b         # local LLM, no API key needed
+cp .env.example .env
 docker compose up -d            # PostgreSQL (schema auto-loaded)
 pip install -r requirements.txt # also needs ffmpeg on PATH
 uvicorn app.main:app --reload
 ```
+
+The LLM runs through [Ollama](https://ollama.com) (`OLLAMA_URL`, `OLLAMA_MODEL`). If the API runs in Docker, use `http://host.docker.internal:11434`. Transcripts over `LLM_CHUNK_WORDS` words are extracted in chunks and merged, which helps smaller models on long meetings. Set `LLM_PROVIDER=anthropic` to use Claude instead.
 
 ## API
 
@@ -37,5 +40,5 @@ curl localhost:8000/meetings/1/status
 ## Status and known gaps
 
 - Tested: API, status tracking, retries, JSON parsing and scoring (`pytest`, LLM mocked).
-- **Not yet run end to end:** Whisper on the AMI audio and the real LLM calls (no API key or Whisper model download was available while building).
+- **Not yet run end to end:** Whisper on the AMI audio and the real LLM calls (the build environment had no Ollama server or Whisper model download).
 - **Human summaries still needed:** the HF AMI dataset has transcripts only. Write `ami_*.human.json` files (or take AMI's official abstractive summaries) before running the evaluation, then refine the prompt in `app/summarize.py` from the recorded misses.

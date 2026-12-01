@@ -60,3 +60,21 @@ def test_scoring():
     s = score_meeting(pred, ref)
     assert s["summary_f1"] == 1.0 and s["action_recall"] == 0.5 and s["owner_accuracy"] == 1.0
     assert s["missed_action_items"][0]["owner"] == "Carla"
+
+
+def test_long_transcript_is_chunked_and_merged(monkeypatch):
+    from app.config import settings
+    calls = []
+
+    def fake_chat(system, user):
+        calls.append(system)
+        if system == summarize.MERGE_SYSTEM:
+            return '{"summary": "Whole meeting."}'
+        return '{"summary": "part", "decisions": ["Ship Monday"], "action_items": [{"task": "Fix bug", "owner": "Ben"}]}'
+
+    monkeypatch.setattr(summarize, "_chat", fake_chat)
+    monkeypatch.setattr(settings, "llm_chunk_words", 5)
+    out = summarize.extract("a b c d e\nf g h i j\nk l m n o")
+    assert len(calls) == 4  # 3 chunks + merge
+    assert out.summary == "Whole meeting."
+    assert len(out.decisions) == 1 and len(out.action_items) == 1  # deduped
