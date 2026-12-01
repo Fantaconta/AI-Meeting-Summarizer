@@ -1,0 +1,3 @@
+{"summary": "The team discussed the login bug blocking the release and decided to move the release to next Monday.",
+ "action_items": [{"task": "Fix the login bug by Thursday", "owner": "Ben"},
+                  {"task": "Update the customer announcement", "owner": "Carla"}]}

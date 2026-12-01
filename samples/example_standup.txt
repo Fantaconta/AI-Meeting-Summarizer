@@ -1,0 +1,4 @@
+Anna: Let's start. The login bug is blocking the release. Ben, can you fix it by Thursday?
+Ben: Yes, I'll fix it by Thursday.
+Anna: Good. We also decided to move the release to next Monday. Carla, please update the customer announcement.
+Carla: Will do, I'll send it tomorrow.

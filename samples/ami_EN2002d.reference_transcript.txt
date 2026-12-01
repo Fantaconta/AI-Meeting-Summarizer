@@ -1,0 +1,1332 @@
+FEO070: forget every time that the
+FEO072: oh dear this doesn't stick at all
+FEO072: what rena
+FEO072: what this bit or this b
+FEO072: like this
+FEO070: where did my oh it's it's stuck here
+MEE073: wanna go today
+MEE073: ooh
+FEO072: i sabotaged it
+FEO070: yeah
+FEO070: okay
+FEO070: keep an eye if i'm dropping this 'cause just seem ah as i said it doesn't seem very s perhaps sweater
+MEE071: ooh there you go
+FEO072: yeah mine doesn't stick today either
+MEE071: doesn't wanna stay
+MEE073: yeah seems slippery
+FEO070: or maybe if i set it here on the this brand thing
+FEO070: are they on yeah
+FEO070: on
+MEE071: yeah
+FEO070: okay
+MEE073: what day is it
+MEE073: okay
+FEO072: who wants to write summary
+MEE073: summary
+FEO070: what
+MEE073: um no
+FEO070: was that a answer
+MEE073: no just the summary
+MEE073: no that was just summary
+MEE073: no
+MEE073: um no um okay
+FEO072: oh
+FEO072: i'll do it
+MEE071: no it won't
+FEO070: well okay
+FEO070: i was just about to
+MEE073: oh write the sum okay right
+MEE073: yeah okay
+FEO072: um have you changed the the file yet
+MEE073: i did i was trying to i didn't have privileges to get in to update your file
+FEO072: oh
+FEO072: yeah
+MEE073: i w i actually meant to i meant to send the email and then i was just c didn't get around to it
+FEO072: yeah i forgot that actually
+FEO072: yeah
+FEO072: no when we um when you said at the beginning i thought must check the read write and then i never did it
+MEE073: yeah i had yeah 'cause i forget mine as well and it's just like you know every time put something in there
+FEO072: no
+FEO072: alright
+MEE073: um so yeah i was j yeah
+MEE073: that was the main thing so um as soon as that's in it'll be right out
+MEE073: i was making a couple of little change as well
+MEE073: so so those will be able to play with
+MEE073: still working on the um trying to get the topics and summary search implemented as well
+MEE073: so that's that's sorta tonight as well
+FEO072: mm-hmm
+MEE073: so um yeah
+MEE073: other than that it's sorta coming along
+MEE073: um getting a better feel for all these nite objects
+MEE071: yeah
+FEO072: mm g yeah
+MEE071: the fun and games
+MEE073: it's just i don't know it seems a little chaos
+FEO072: uh
+MEE073: i don't know it's just it's um i don't know it's it's like if you're gonna use this stuff later on in your life
+MEE071: yeah
+FEO072: yeah
+MEE073: then you t spend the time to invest and learn all about them but it's like okay wow
+MEE073: what's the minimum i can get away with that that will get me what we need
+FEO072: yeah yeah exactly yeah
+MEE071: yeah
+FEO072: yeah
+MEE073: so it's like i don't know unless i wanna do something with this in the future
+MEE071: yeah
+FEO072: make browsers for the rest of the night
+FEO070: you could change your project
+MEE071: seems unlikely
+MEE073: yeah right
+FEO070: do a p. h. d. or uh yeah
+MEE073: yeah mm
+MEE073: i don't know
+MEE073: anyways so um yeah that's my bad
+FEO072: there is a file in the directory called disful
+FEO072: i ho what is it
+MEE073: i th
+MEE071: it's an excel s s. x. dot x. s. l.
+MEE073: i think i yeah
+MEE073: i i saw that and i'm just trying to remember if i did create it
+FEO070: i haven't created it
+MEE073: 'cause i think i was 'cause i was trying some stuff uh a couple weeks ago uh so that may be mine
+MEE073: um
+MEE071: doesn't st have anything in it oh it does it has about three lines of x. m. l. that didn't do much i think
+MEE073: oh really
+MEE073: okay
+FEO072: oh right
+MEE073: oh yeah
+FEO072: yeah that's right yeah yeah
+MEE073: okay okay
+MEE071: yeah
+MEE073: yeah 'cause i saw it again today and i was just won was that me
+MEE071: what's that
+MEE073: yeah i think that was me i think so
+FEO072: oh right
+MEE073: um but yeah i'll yeah that was that was and sure
+FEO072: well
+FEO072: j do you want remo move that just n just for nicety
+MEE071: it just seems to be occupied
+MEE073: no
+MEE073: g
+MEE071: the place is alright doesn't matter really
+MEE073: give you false impressions of what's hap s something's going on
+MEE071: there's plenty in there
+MEE071: i had lots of stuff in there yesterday that did you see
+MEE073: yeah i know it
+FEO070: i i do
+MEE073: tons tons
+FEO072: yeah yeah
+MEE071: loads of stuff
+MEE073: all those objects yeah
+MEE071: oh no they live there but there's i had even more stuff there yesterday
+FEO072: and really
+MEE071: i was unzipping all this kind of crazy huge things that were enormous
+MEE073: right
+MEE071: i needed them they were for this though
+MEE071: it's alright but uh
+MEE073: how's our quota on that
+MEE073: what's what do actually do you know how much we have
+FEO072: oh it's huge several gig i think
+MEE073: yeah okay
+MEE073: so we probably won't have to worry about that
+FEO070: yeah
+MEE073: yeah
+FEO070: shoulda run the i. l. in that directory
+MEE071: yeah it's uh it's about yeah it's so i think there's about eight gigs on there
+MEE073: yeah
+FEO070: yeah
+MEE071: so yeah it's no problem
+FEO072: yeah something like that yeah
+MEE073: okay
+MEE071: it's just much bigger than all of our home directories combined isn't it
+MEE073: yeah exac exactly
+MEE073: um i don't know
+FEO070: sounds good
+MEE073: how's everything else going
+FEO072: has anyone had time to to play with it
+MEE071: yeah
+MEE071: i had a play with it um yesterday
+FEO070: oh
+FEO072: any comments
+MEE071: uh no it was good really
+MEE071: yeah i liked it
+MEE071: um
+MEE071: uh
+MEE071: it uh generated a lot of exceptions in the background
+MEE073: oh yeah
+MEE073: actually
+FEO072: um
+MEE071: but they didn't cause any problems but it just
+MEE073: do we wanna keep that
+FEO072: oh right
+MEE073: like are we keeping that how that happens
+MEE073: it just prints everything out in the in the shell as well like as it does everything it just kinda i guess that's its default behaviour anyway
+FEO072: might as well yeah
+MEE073: so it's just kinda doesn't really do anything
+FEO072: i mean yeah
+MEE073: so okay
+FEO072: the thing is that yeah there is as i said a while ago
+FEO072: there is still this one error which is a bug in in n. x. t. um that r r always generates these
+MEE073: oh right
+FEO072: i think when you when you left click or right click or something i can't remember now
+MEE073: yeah
+FEO072: um but if it's a real error then it it stops so you can't do any any more
+MEE071: uh yeah i didn't discover any of those yeah
+FEO070: it's good thing
+MEE071: i did have a look
+MEE073: 'kay
+FEO072: good
+FEO070: yeah
+FEO072: good
+FEO072: good
+MEE071: i prodded it to see if it'd break but it didn't break too m i didn't play that long but um it seemed alright really yeah
+MEE073: right
+MEE073: yeah
+MEE071: and it the the th the start up's great looks quite good looks alright
+MEE071: and so yeah yeah
+FEO072: yeah
+MEE073: yeah
+MEE073: i was more or less just playing with the things that had to do directly with what i was doing
+MEE073: so i didn't didn't take it for a full test drive yet
+FEO072: okay
+MEE073: but uh i can do that
+MEE073: that's well right after this yeah
+FEO072: yeah be good
+FEO070: yeah
+FEO072: is there any any comments you have about just like wording and or some sort of minor things
+FEO070: i'll do it
+MEE071: no looked alright
+FEO072: hmm
+MEE071: the only the only thing is the it's not the start up screen is not too pretty
+MEE071: but uh the the s it doesn't matter too much
+MEE073: a lot of this java stuff isn't though
+FEO072: yeah i know
+FEO072: at the moment as well the whole windows that pop up are not pretty at all
+FEO072: but um you know i would make them a bit nice if i had more time but at the moment it doesn't look like that
+MEE073: mm-hmm
+MEE071: no it's not it's not it's not a um it's not the top priority is it
+FEO072: so i will if
+MEE073: if you if you ch if you change your window manager it might look a little bit nicer
+MEE071: yeah
+MEE071: i think it'd look better on windows as well actually
+MEE073: just yeah
+MEE073: oh yeah
+MEE073: okay right
+MEE071: 'cause um it java uses the native windows doesn't it
+MEE071: so
+MEE073: yeah
+MEE071: yeah
+MEE073: yeah
+MEE071: but we don't
+MEE073: actually can we run it on windows
+FEO070: hey zoe
+MEE071: no
+FEO072: but that took me so long to do this bloody start window
+MEE071: do they
+MEE073: oh yeah
+FEO072: nasty
+MEE071: yeah
+FEO072: so i'm quite glad that it looks you know ni nice on one or this kind of thing
+MEE073: okay
+MEE073: were you using like a gui builder or just all from code
+FEO072: no this is just yeah
+MEE073: okay and that's
+MEE073: that's nasty
+MEE071: well the um the um speaker characterisation is finished
+MEE073: oh yeah
+FEO072: alright
+MEE073: wow
+MEE073: okay
+MEE071: i haven't done it i haven't updated all those object files though 'cause it takes ages on these computers
+FEO070: it's good
+MEE071: so i do it it's faster for some bizarre reason if i log in at home and then run the code
+MEE071: it runs it much faster than if i do it here
+FEO072: that's odd yeah
+MEE071: but
+MEE073: hmm
+MEE071: but that's why i just can't to sit in the lab and wait half an hour or whatever it takes
+MEE073: well well can you can you connect to your home machine from here and then start it from there
+MEE071: yeah
+MEE073: just yeah
+FEO072: try that a few times
+MEE071: no i tried that but l yeah
+MEE073: i don't know
+FEO072: yeah i started i started using your um um the speak i don't know if you've seen that in the yeah
+MEE073: i've done stuff like that before it's insane it's insane
+MEE071: it'll really speed it up
+MEE073: yeah
+MEE073: yeah
+MEE071: yeah
+MEE071: yeah
+MEE073: yeah
+MEE071: i saw that yeah
+MEE071: i saw that it it doe it's tells tells you what speakers uh are in which meeting and then you can see which topics which topics yeah
+MEE071: something like that yeah
+FEO072: yeah yeah yeah
+FEO072: but it's good your your stuff is really coo good
+FEO072: it's got a good interface and easy to use
+FEO072: it's nice
+MEE071: yeah
+MEE071: the um th the dialogue acts are all done and they're quite amusing some of them
+MEE071: but there's some of them some of th the thing actually what i wanted to talk about dialogue acts was um there are some that occur all the time that i just and i don't know how interesting there are
+MEE071: so the fir one statement is that it will b i'd removed it 'cause w it was like everything is prefixed by statement
+MEE073: mm
+MEE071: every single dialogue act starts with statement and um so everybody's top statement
+FEO072: right
+MEE073: right
+FEO072: well wouldn't won't we include that then
+MEE071: so it
+FEO070: who
+MEE071: so i got rid of that
+MEE071: and then everybody the next one seems to mostly be back channel
+FEO072: yeah
+MEE071: well i don't know what that means
+MEE071: who knows what back channel
+MEE073: what was it
+FEO070: what
+FEO072: it's when they say mm uh-huh yeah
+MEE071: is that what that means
+FEO072: yeah
+MEE071: oh keep that then
+FEO070: okay
+MEE071: um and then the others are quite
+FEO072: i don't know if that's very useful because everyone does it
+MEE073: well it's kinda boring yeah
+MEE073: exactly
+FEO072: it's very
+MEE071: yeah
+MEE071: some people don't though
+MEE071: there are some people who don't do that
+FEO072: really
+MEE071: actually yeah you can see that they don't do that and it's the bottom of their list
+MEE073: hmm
+FEO072: they're asleep i think
+MEE071: yeah
+MEE071: i know
+FEO070: it's just very quiet
+MEE073: right
+MEE071: some people have and acknowledgement is a big one that comes up all the time yes no questions
+MEE071: um uh what else comes up
+FEO072: so which you know suggest maybe you can suggest a few that which which would be interesting to list
+FEO072: like three or four or something
+MEE071: yeah
+MEE071: but that's the thing and so i wanted to know whether or not we 'cause at the moment you can get there's a method that will just give you the top five for or the top x.
+MEE071: you give it any number and it will give you the top whatever for each person
+FEO072: mm-hmm
+MEE073: oh yeah cool
+FEO072: very nice
+MEE071: and then each meeting knows about all the different dialogue acts for each person in the meeting and the amount that that occurred
+MEE071: and will give you that in top order as well or will give you or you can just search for each specific dialogue act
+MEE071: do you have to search on in b. s and k. s rather than real words right at the moment
+MEE071: but i can change that
+FEO072: mm-hmm
+MEE071: um so i don't know what we want to display
+MEE071: that's what i m that's what i'm asking you really
+MEE073: okay right
+MEE073: or i don't know if we have like uh a choice so they can filter those out f the the top most common
+MEE073: just say okay all show all or show you know only the im interesting ones
+MEE071: all's a lot all's like twenty five
+MEE073: yeah
+FEO072: but
+MEE071: dialogue acts per b
+FEO072: i mean do we do we care if you know why not w i think you know it'd be it'd be difficult
+MEE073: yeah
+MEE073: i don't know yeah it doesn't really matter
+MEE073: well if we just automatically filter these out
+FEO072: but it would be difficult if you know if in the um speaker characterisation window we had a heading you know top five dialogue acts
+FEO072: and then then the little brackets but they're not actually the top five but top five minus the most common ones which are you know
+MEE071: yeah
+MEE073: they're boring
+MEE071: i think we should have the global top five that cause it each speaker's got top a top whatever
+FEO072: because
+MEE071: and so just say one of the boxes just explains does this is my top five dialogue acts for the speaker
+FEO072: for the speaker
+FEO072: yeah
+MEE071: and then in the meeting you have what you could either have the most commonly occurring ones or you could have a list of each speaker's top dialogue acts
+MEE071: either of those would do you
+MEE071: but it would start take a lot of space if you have it
+FEO072: no i wouldn't yeah
+MEE071: or you could have no you don't need that
+MEE071: so you s 'cause it's 'cause it's a speaker window the speaker characterisation window comes up
+FEO072: exactly yeah
+MEE071: so you've got the global one there and then here you can just have the top five in this meeting
+FEO072: yep
+MEE071: and then then the top five in that meet in global the top five this meeting and then the rest is r obvious isn't it
+FEO072: yeah
+MEE073: mm
+FEO072: yeah yeah yeah
+MEE073: right
+FEO072: yeah
+MEE073: yeah
+MEE071: yeah
+FEO072: yeah just do top five both local and global and then have another
+FEO072: um but then we want a selection of three or four maybe interesting ones and then
+MEE071: that occur
+MEE071: but you th some often the interesting ones don't occur things like joke don't occur very often
+MEE071: well they do sometimes but they're not that common
+MEE071: one guy has top five joke
+MEE071: one of them is joke
+MEE071: he's an undergrad
+FEO070: oh
+MEE071: that's quite funny
+FEO072: you followed all this up
+MEE071: yeah
+MEE071: yeah it's interesting isn't it
+MEE073: okay
+MEE073: actually yeah
+MEE073: this is good for browsing though
+MEE073: it's perfect
+MEE073: i mean that's sorta exactly what you wanna do and look at these things
+FEO070: yeah
+MEE073: and so yeah who's doing what
+MEE071: yeah
+FEO072: yeah see and that's what speaker characterisation gives you
+MEE071: he's the joker
+MEE073: exactly
+MEE073: it's fun
+MEE071: yeah
+FEO070: it's like i'm only interested in this guy 'cause he seems to be funny
+FEO072: who's the one who dr
+MEE071: yeah exactly
+MEE073: right
+FEO072: yeah
+FEO070: so what is it
+MEE073: yeah
+MEE073: let's take 'em to the next joke
+FEO072: yeah
+MEE071: yeah
+MEE073: yeah
+MEE071: that'd be quite good wouldn't it
+FEO072: um so is is this percentage then um if you say like um joke for this speaker is percentage
+FEO072: i don't know twenty is that the ho what percentage of his speech is joke or w how what percentage of the jokes
+MEE071: yeah
+MEE071: what percentage of the dialogue acts that he makes are jokes in the meeting and globally separately so once globally
+FEO072: are jokes
+FEO072: yeah
+FEO072: yeah
+FEO072: okay
+MEE071: yeah
+MEE071: um i think most things are coded with a dialogue act
+MEE071: a lot of them are coded with z. which means no label
+MEE071: so i just ignored that as well
+FEO072: yeah
+MEE071: 'cause that's boring
+MEE071: and statement which is boring
+MEE071: and also the other thing that they have is um if somebody quotes something so if i quote a joke to you they separate that
+MEE071: so they put they put the the dialogue act and then they put a double a colon and they put that aside
+MEE071: just ignored anyth any quoted material 'cause it's got nothing to do with i just scrapped it
+MEE073: hmm
+FEO072: yeah
+MEE073: right okay
+MEE073: yeah
+MEE073: well it's not a real joke anyways
+MEE071: yeah yeah yeah somebody else's joke
+MEE071: so yeah you have to be original about your material
+FEO072: yeah
+FEO072: yeah i mean just keep it simple as
+MEE071: otherwise we don't credit it to you
+MEE073: yeah
+MEE071: yeah
+FEO072: um
+MEE071: yeah
+MEE073: okay that sounds real so that's sort of implemented now or is that or is it close
+MEE071: yeah that's all done yeah
+MEE073: wow
+MEE071: all done yeah
+MEE073: super
+MEE073: okay
+MEE071: um yeah i just have to i'll just finish there might be some polishing
+MEE073: like to test that
+MEE071: i can't remember
+MEE071: but i think it's pretty much complete done
+MEE073: mm
+MEE073: actually
+MEE071: so i'll do that tonight
+MEE071: just put it up there
+MEE071: so you can us start using that whenever
+MEE073: yeah
+MEE073: and when i update my n. l. just uh recompile the m. browsers and then just uh get that
+FEO072: you will yeah
+MEE073: yeah
+MEE073: well so it'll use as my part as well my um the m. search
+FEO072: yeah
+FEO072: sounds good
+MEE073: it w actually do we have like naming convention for s our sorts files
+MEE073: just prefix 'em with an m. and or
+FEO072: yeah i was thinking that um it sort of turned out that way a bit didn't it
+MEE073: yeah
+MEE073: yeah
+MEE073: well that's sorta what i was doing
+MEE073: it like for your stuff do you have no
+MEE071: no i just well it's called meeting and speaker
+MEE073: oh okay alright
+MEE071: well i can judge it if you want
+MEE073: it doesn't really ma no it doesn't matter at this point
+FEO072: i don't know
+FEO072: does it matter
+MEE071: yeah
+MEE073: no i was just kinda curious
+FEO072: oh i was
+MEE073: i'm thinking about future stuff maybe if
+MEE071: we could put it in a sep in a p package
+MEE073: yeah that's true too
+MEE071: if you can be bothered
+MEE073: yeah yeah doesn't matter
+MEE071: well it doesn't seem to make any differ i've never ever used java packages
+MEE071: doesn't even make any difference
+MEE073: yeah exactly
+MEE073: 'cause
+MEE071: as long as in the same directory it works
+MEE071: so sod it
+MEE073: yeah
+FEO072: mm
+MEE071: right
+MEE073: okay
+FEO072: i have one one m one little question that i reckon we should have a little icon for our browser
+MEE071: well then you can double click on and it oh oh
+FEO072: well no the thing is um in yeah in the the top left
+MEE071: no
+FEO070: like instead of the
+FEO072: at the moment they've got an x. which is you know n. x. t. and it's sort of a bit cheeky to use that
+MEE073: oh yeah
+MEE073: yeah
+MEE071: yeah it will have something else
+FEO072: so
+MEE071: just borrow a little microsoft gif like that
+MEE073: hmm
+MEE073: mm yeah right
+FEO072: no we want something original
+FEO070: oh
+FEO072: what do you suggest
+FEO072: we could the only thing i could think of was an m.
+MEE073: yeah i know yeah
+FEO072: but
+MEE073: same here
+MEE071: m. b.
+FEO070: we have the g big yellow one maybe
+MEE071: where have i seen that before
+FEO070: no huh
+FEO072: we'd be sued for that i think
+MEE073: oh right
+MEE073: super size meeting browser
+FEO070: yeah
+FEO070: yeah that would be good
+MEE073: well it's
+FEO072: yeah
+MEE071: yeah
+MEE073: i don't know
+MEE073: um
+FEO070: ah no
+MEE073: just probably basic just text font and just something nice something solid maybe
+FEO072: yeah um
+MEE071: yeah anything you like yeah
+MEE073: be a good
+FEO072: i mean it's tiny so we can't really put more than one character really or one sort of simple gif
+MEE073: yeah exactly
+MEE073: i know
+MEE073: anybody have any um artistic talent
+MEE073: no
+FEO072: no
+MEE073: no
+MEE071: do you think we'd be doing uh m. s. c. s in informatics if we did
+MEE073: ok
+FEO070: oh
+FEO072: well i can dr
+MEE073: yeah
+MEE073: oh it's possib some people are balanced
+FEO072: yeah
+MEE071: some people do yeah
+MEE073: some people are no i know some balanced people
+MEE073: no
+MEE073: maybe i'll check see if i can find anyone
+MEE071: yeah
+MEE073: um
+FEO072: well if you find anything then send it to me
+MEE073: okay
+FEO072: otherwise i'll i'll make up some m.
+MEE073: how do you s add that to the to the java programme
+MEE073: is it just basic little okay
+FEO072: i'm not sure actually
+MEE073: uh-huh yeah
+MEE071: that's really easy
+FEO072: i'm thinking yeah
+MEE071: you do it in um one of the w whatever the main is it you set w gif or some set f set set picture or something
+MEE073: oh
+FEO072: yeah yeah yeah i i know yeah i know how to how to put it there
+MEE071: it's really simple
+MEE073: so just in the main frame
+FEO072: but i'll have to import it somehow
+MEE073: okay
+MEE073: okay right
+FEO072: i'm not quite sure
+FEO072: but
+MEE073: right okay
+MEE071: yeah i think you just give it a file name and it tells it it knows
+FEO072: yeah yeah probably
+MEE073: oh so it'll do the automatic scrunching down if it's bigger
+MEE071: yeah yeah it just sticks it in the corner
+MEE073: oh cool
+FEO070: yeah
+MEE073: nice
+MEE071: yeah yeah
+MEE073: super
+FEO070: we have to remember to include that in our evaluation how they did the gif improve your browsing experie
+MEE071: yeah
+MEE073: they know it's a distincting di distinctive experience i guess
+FEO072: yes
+MEE071: yeah
+FEO070: sorry
+FEO072: oh yes
+MEE073: yeah
+MEE071: it could even have some sound when it comes on
+MEE071: it go welcome to the meeting browser
+FEO072: no
+MEE073: can we g
+FEO072: no uh
+MEE073: can we get sound on these machines
+MEE071: no that's problem
+MEE073: yeah
+MEE073: i wish actually have you ever managed n oh yeah you must have yeah got play any sort of music on the dice machines
+MEE071: have to do it in the
+MEE071: not no but i think if you put headphones in it will just play just normally
+MEE073: right okay
+MEE073: oh right right
+FEO072: if
+MEE073: they have them on the front too i think
+FEO072: if the sound card is registered to your name which it usually is not and you have to re boot and sometimes it still doesn't work then yeah
+MEE073: yeah
+MEE073: mm
+MEE071: yeah
+MEE071: yeah
+MEE073: okay right
+MEE073: right
+MEE071: sometimes it works yeah
+FEO070: i guess that's why we have a separate speech lab
+MEE073: damn
+MEE073: yes
+MEE071: yeah
+FEO070: yeah
+FEO070: yeah um
+MEE073: yeah
+MEE073: get a lot of audio
+MEE073: no
+MEE073: okay
+MEE073: um okay well this this looks good
+FEO070: 'kay
+FEO070: yeah
+FEO070: yeah
+FEO072: um
+FEO070: i ran in some troubles with the indexing but uh f found another package i instead of writing it from um the scratch
+FEO070: 'cause it well i don't know um just now but i haven't played around it that much
+FEO070: but
+FEO070: we'll see what happens in the next few days
+MEE073: yeah
+MEE073: are we gonna be uh trying to get the output from that and i don't know still haven't found out if it's um
+MEE073: feasible to open up more than one well
+FEO070: yeah we'll think about that
+MEE073: as many mm nom objects as we can for each meeting to do like we were gonna need like figure that the ranking did make sense
+MEE073: like to be looking through the highest ranked ones first
+MEE073: so if we are gonna look through only five of them
+MEE073: just pick the top five to to do the the search and since that's probably what we're looking for anyways
+FEO072: mm-hmm
+MEE073: so
+FEO070: i can send you right now
+FEO070: like
+MEE073: yeah
+FEO070: um
+MEE071: i still can't make it run t. n. t. from java
+FEO070: c.
+MEE073: are you serious
+MEE073: maybe i'll try
+MEE071: yeah you try it
+MEE071: if you can make it work then i'll be well chuffed
+MEE073: yeah
+MEE073: okay
+FEO070: yeah
+MEE073: s yeah i'd that'd be a surprise 'cause i'm bad at java
+FEO070: yeah
+MEE073: yes
+MEE073: um
+FEO070: i didn't expect this course to be so much about java
+FEO070: but uh feels like it's it's a java course more than anything else
+MEE073: yeah seriously
+MEE071: it's a java course
+FEO072: yeah
+MEE073: mm yeah
+FEO070: it's just like
+MEE073: practical java
+FEO072: in fact it's a n. x. t. package
+FEO070: yeah
+MEE073: yeah
+MEE071: course yeah
+MEE073: how do you guys find the documentation for n. x. t. and
+MEE071: right
+FEO072: yeah
+MEE073: yeah okay good
+MEE073: that's my belief as well
+FEO072: i mean sometimes they have methods that don't have any explanation to them at all
+MEE073: yeah
+MEE071: yeah i think it was
+FEO072: so you just like right i'll try this then and see what it gives me
+MEE071: so what does
+MEE071: yeah
+MEE073: yeah
+MEE071: and it uh it's was apparently generated by going to d generate javadoc and it just went spat it all out and they never bothered to uh d comment anything
+MEE073: yeah
+MEE073: yeah exactly
+MEE073: well it's still i guess research platform
+MEE071: yeah
+MEE071: at least get to know what methods are there
+MEE073: uh
+MEE073: yeah
+MEE071: so without having to look at the source codes
+MEE071: yeah yeah
+MEE073: yeah that's true
+MEE073: okay
+MEE073: i was just curious
+MEE071: what
+FEO072: hmm
+MEE073: well
+MEE071: yes that's it right here
+FEO070: so
+MEE073: so c did we have a date for when we actually want the system done
+FEO072: friday
+MEE071: today wasn't it
+MEE073: i thought i thought we said th i thought we ch yeah i thought we change it to the tenth or something
+FEO070: we change it to friday
+MEE071: it's the eighth
+FEO072: i thought it was friday
+MEE071: okay
+FEO070: yeah
+MEE073: um 'cause the thing is i mean we can keep working on little things f you know and sh oh well we should do this or do this
+FEO070: i guess that's not
+MEE073: should we um
+MEE073: so i don't know do we want to set an actual hard deadline for like did when exactly were we gonna start the evaluation
+FEO072: yeah i think we both should yeah
+FEO072: well that's the problem because steve hasn't given us any details has he
+MEE073: mm 'kay
+MEE073: well we yeah i guess well we can still come up with like test cases or whatever for for the people and just yeah
+MEE073: come up with scenarios that sort of thing
+FEO072: that's true
+MEE073: i mean that's that's fairly straight forward
+FEO072: i i'm sure we could do that in like a meeting
+MEE073: and could actually be fun
+MEE073: yeah exactly
+FEO072: and make it up together
+MEE073: that's true just brain storm yeah
+FEO072: yeah
+MEE073: yeah
+FEO072: um
+FEO072: the thing is yeah we had the the deadline last friday
+FEO070: yeah
+FEO072: but we won't be able to do any evaluation during the weekend anyway so i think we could set monday
+FEO070: no
+MEE073: yeah that's true yeah
+FEO070: so we
+FEO070: yeah that would be more reasonable
+MEE073: yeah
+MEE073: right
+FEO072: and that would give us the whole weekend
+FEO070: 'cause the i. l. is friday
+MEE073: to work on it as well
+MEE073: yeah
+FEO070: what
+FEO070: oh yeah you have your presenta right whatever
+MEE073: no i've i've got my d. n. l. g. presentation on monday
+MEE073: i have to read the paper
+FEO070: it's too much now
+MEE073: yeah
+FEO070: well but yeah monday
+MEE073: mm-hmm
+FEO070: we'll try and do monday
+MEE073: yeah i think so
+FEO070: um i mean we could
+FEO070: should we meet up monday
+FEO070: or
+MEE073: we'll probably have to talk to steve at some point as well i guess
+FEO070: should we
+MEE073: but um
+FEO070: yeah
+FEO070: just sh like w
+MEE073: i'll probably just have a regular tuesday meeting with him
+MEE073: like we can send him an email but i don't know if he's around even
+FEO070: yeah
+FEO070: just
+MEE073: he's not around this week is he or that's why i think that's why we didn't have the the meeting
+FEO072: i don't know
+FEO072: i think it was
+MEE071: don't know
+MEE071: maybe it's just a day i don't know
+FEO072: yeah
+MEE073: yeah 'kay
+FEO070: yeah
+MEE071: send him an email
+MEE071: he'll probably re do it anyway
+MEE071: so
+MEE073: yeah it's true
+FEO070: okay
+MEE073: although do we really want the answer
+MEE073: s s so if we don't ask we can push it off and
+FEO070: okay
+FEO072: yeah
+FEO070: yeah
+FEO072: exactly yeah
+FEO070: yeah
+FEO072: at the end we'll say yeah but you never gave us any test subjects
+MEE073: yeah
+MEE071: yeah w
+FEO070: well so he's supposed to give us test subject
+FEO072: well sort of that's how i understood it
+FEO070: did he say that or what
+MEE071: he said he might he would try
+FEO072: he would he would make something up
+FEO070: okay
+FEO072: ha yeah find some people that's how i understood it
+MEE073: yeah
+MEE073: yeah
+FEO070: 'cause we're gonna get an email on our uh m. s. c. list saying from steve we need volunt yeah
+MEE071: yeah
+MEE073: yeah that's
+FEO072: um the thing is you know
+MEE073: you're right yeah
+MEE073: we're looking for volunteers
+FEO072: yes
+MEE073: yeah
+FEO072: um i think if we if we don't get anything from him then we should just do our friends basically
+FEO070: yeah
+MEE073: yeah if they have time
+FEO070: well th they gonna u need us
+MEE073: it's hard finding people
+MEE071: hmm
+FEO072: well they're your friends so they should
+FEO070: they're gonna need us for like perception projects and things like that
+MEE073: yeah yeah i know but
+MEE073: yeah
+MEE073: yeah that's true
+FEO070: so yeah
+FEO072: but it's not gonna take long
+FEO072: it's only only gonna be half an hour maybe
+MEE073: yeah that's true
+MEE073: yeah
+MEE073: yeah
+FEO070: we need to use each other for those
+FEO072: um
+MEE073: yeah
+MEE073: actually some other friends of mine in different programmes might might be more willing
+FEO070: yeah that's true
+MEE073: have more of a break
+MEE073: so that might be an idea get a range of types of people as well
+MEE073: like not like highly computer lit like not you know linux literate or yeah
+FEO072: maybe yeah
+FEO072: well it will be
+FEO072: yeah
+FEO072: it'll have to be yeah
+MEE073: i think that might be good as well
+FEO072: hmm
+MEE073: set a wider range of people
+FEO072: so
+MEE071: so how many people do we uh try and 'cause it
+MEE073: uh no i think like three or four maybe
+MEE071: yeah
+MEE073: bet that would be a good yeah i think that d no that's that's a lot
+FEO072: really
+MEE071: yeah yeah
+FEO072: i was thinking of like ten
+MEE071: no it'll take forever and then you gotta analyse the results
+FEO072: fifteen
+MEE073: no
+MEE073: yeah exactly
+MEE071: no no no no no forget it
+FEO072: uh
+MEE073: like the thing like did an h. c. i. course a while ago and it's just that's what these yeah there's three people
+FEO072: really
+MEE073: yeah
+MEE073: and that was fine
+MEE073: then you can do a massive amount of analysis on three people
+FEO070: yeah
+FEO072: really
+MEE073: yeah
+MEE073: yeah
+MEE073: oh yeah
+MEE073: s we don't want to
+FEO072: how can you get a range of people if you have three
+MEE071: yeah but one computer scientist one l and one dude off the street
+FEO070: yeah
+FEO072: one art student
+MEE073: yeah exact exact mm visible minorities
+FEO070: yeah
+FEO070: yeah yeah
+FEO072: yeah
+FEO070: and then one's supposed to be a woman
+FEO070: and one's supposed be a man
+FEO072: yeah
+FEO070: and one i don't know
+MEE073: yeah
+FEO072: and hen we should just have two
+MEE071: yeah one man one woman yeah
+FEO072: yeah
+FEO072: oh dear
+MEE073: three or four
+MEE073: oh god
+FEO072: um
+MEE073: um but yeah if he finds them then that's cool
+FEO070: oh yeah
+MEE073: if he finds the people
+FEO070: yeah okay
+MEE073: m um
+MEE071: yeah
+FEO072: another thing um we have the we have the um the presentation on like in one and a half weeks or something whatever it is
+FEO070: should we just yeah
+MEE073: oh writing up
+FEO070: yeah
+FEO072: or nearly two weeks
+MEE073: looks brilliant
+FEO070: yeah it's tuesday the twenty second
+MEE071: two weeks
+FEO072: oh is tu yeah it is two weeks then
+MEE071: two two two weeks today
+FEO070: yeah
+MEE073: okay
+FEO072: do we have to have done the evaluation by then
+MEE071: yeah
+FEO070: i think so
+MEE073: um i thought the evaluation maybe for the report
+FEO070: well uh
+MEE073: so th and that's due on the twenty fifth
+MEE071: when's the report hand in
+MEE071: is oh right is that th is that the friday
+MEE073: twenty fifth is is it
+MEE073: i is it
+MEE073: that's what i understood
+FEO070: what
+FEO072: it's the thursday
+FEO072: no the thursday i think
+FEO070: oh it's a thursday
+MEE071: the twenty fourth then
+FEO072: i think it's the thursday
+FEO070: yeah
+MEE073: i thought it said twen i thought he said twenty fifth
+FEO070: so it's not the yeah
+MEE073: even though it's good friday i thought okay
+MEE071: yeah
+FEO070: it's not a good friday if if that's
+FEO072: is that good friday already
+MEE071: yeah yeah that's good friday
+MEE073: yeah
+MEE073: oh yeah
+MEE073: easter two days yeah
+FEO072: wow
+FEO070: it's not a good friday if it's a deadline
+MEE071: yeah
+MEE073: no
+MEE073: well it wasn't originally either
+FEO072: no
+MEE073: so um yeah okay
+FEO072: well it i'm sure on the web site it says thursday
+FEO070: no
+FEO072: hmm
+MEE073: okay
+FEO070: can have a look
+MEE073: so that gives us two days to do the uh evaluation
+FEO070: the report yeah
+MEE073: no evaluation i was gonna say
+FEO070: no okay
+FEO072: well you know the the question is i do we need the evaluation for the presentation
+FEO070: oh
+MEE073: and report
+FEO070: no we p
+MEE073: i didn't think so necessarily
+MEE073: i wouldn't i wouldn't assume
+MEE073: but we should ask him
+FEO072: we should definitely ask him
+FEO072: because if not then
+FEO070: i thought we would
+MEE071: mm
+MEE071: oh we should have it we should try and have at it done by then anyway i think
+MEE071: otherwise it will start to getting b bit tight otherwise
+MEE073: yeah that's probably c like it's a good target
+FEO070: oh
+MEE073: it's a good yeah
+FEO072: yeah you might be right
+MEE071: we should aim to be finished by monday this monday coming
+MEE071: a week no yeah well basically for tuesday
+MEE071: start the evaluation t pretty much straight away and then get
+MEE073: mm right
+MEE071: get s yeah and then get um
+FEO072: because we need to write a presentation as well
+MEE071: we have to write the report yeah and everything
+MEE073: yeah
+MEE071: we have to write everything
+MEE073: actually it's fun no
+MEE073: no it's it just funny that you know have it finish by monday
+MEE073: 'cause after monday i'm pretty much free for about a week or so
+MEE071: yeah
+FEO072: exactly me too
+MEE073: it's like it's like if we had you know a bit more time
+FEO072: that's the point
+FEO072: yeah
+FEO072: yeah
+MEE073: yeah
+FEO072: well i'm not free after this monday but i'm free at like after the eighteenth
+MEE073: okay
+MEE073: oh the next one okay
+MEE073: see i'm yeah i'm free this after this monday and it's well why
+FEO070: yeah
+FEO070: oh we have three
+MEE073: what else uh that's that's easy compared to the other stuff
+FEO070: s. p. two
+MEE071: s. p. two
+FEO072: because because i don't have anything after the eighteenth apart from this
+MEE073: i mean i'm not even worried about that
+FEO070: aren't you
+MEE073: yeah
+MEE073: yeah okay
+FEO070: oh yeah
+MEE071: and you must have your research proposal
+MEE073: yeah okay
+MEE073: oh
+FEO072: well that's in on the eighteenth
+MEE071: is that in on the eighteenth
+FEO072: mm-hmm
+MEE073: you didn't know that
+MEE071: shit
+MEE073: oh yeah
+MEE071: i've not done at all yeah
+MEE073: how's yours
+FEO070: oh yeah
+MEE073: thank god
+FEO072: ooh
+FEO072: so um
+FEO070: in our uh timeline we r put in twenty fifth and that's the friday i think
+MEE073: okay
+MEE073: maybe that was us then not him
+FEO070: yeah
+FEO070: i'm just that's why i'm trying to find his his dates
+MEE073: no actually i might have this stuff here
+MEE073: schedule
+FEO070: whatever
+MEE073: yeah thursday twenty fourth
+MEE073: deadline for submission of final report
+FEO070: we're planning on having a big party on the twenty fourth
+FEO070: so
+MEE073: oh
+MEE073: well now you can
+FEO070: end of lectures
+MEE073: yeah
+FEO072: so
+MEE073: so twenty fourth so it we sh
+FEO072: anyone fancy writing him an email
+FEO070: oh it's actually twenty fourth
+MEE073: yep
+MEE073: um just to ask whether we need to have the evaluation done for the demonstration
+MEE073: or
+FEO072: that yep
+FEO072: and
+MEE073: we should have it done anyways
+MEE073: but okay yeah
+MEE073: sure
+MEE073: hopefully but yeah
+FEO072: but it's still important to know
+MEE073: is is that is that a part of the demonstration did they want that information the evaluation as part of yep
+FEO072: so we would def
+FEO072: yeah yeah yeah
+FEO072: i mean we need to know that anyway to prepare the presentation in the first place
+MEE073: right
+FEO072: and um
+FEO072: what was the other one
+FEO072: basically how is how is it going with your evaluation proposal
+FEO070: yeah
+MEE073: oh right
+FEO072: have you got people yet for us or what are you thinking and when
+FEO070: did he say anything about like h what he expects of the final report and stuff
+FEO070: like length or
+FEO072: no
+MEE073: um there are a f a few little things
+MEE073: um just made some comments the last meeting
+MEE073: just general like how it all integrates blah blah blah all this kind of stuff
+FEO072: do we know did he ever say how long it was supposed to be
+MEE073: but yeah
+FEO070: only
+MEE073: no
+MEE073: i'd expect somewhere ten to fifteen pages
+FEO072: mm it's gonna be a lot
+FEO070: i mean how long we're this
+MEE073: although it's fifty percent of the mark i think is it
+FEO070: one two
+MEE073: i think
+FEO072: but we can write a lot
+FEO072: i mean i think we should we should write everything
+MEE073: yeah
+MEE073: exactly
+FEO070: yeah
+MEE073: well we have a bit of time to do the writing up
+FEO070: 'cause this i mean we have interim report of seven pages and that's we can y yeah
+MEE073: so that'll be good
+FEO072: seven pages
+FEO072: oh
+FEO070: we could p probably just expand that
+FEO070: i mean 'cause it i mean a lot of it's gonna be the same thing
+MEE073: yeah
+MEE073: just a fine tuned or detailed and yeah
+FEO072: true
+FEO070: yeah
+FEO070: and then i mean write about the evala evaluation and stuff
+MEE073: more stuff
+FEO072: yeah we can n
+FEO070: that's gonna be quite a few pages
+MEE073: yeah that could be yeah that could easily be five or six pages
+FEO070: but
+FEO070: so i don't think
+FEO072: yeah should be good
+FEO070: page is gonna be problem
+MEE073: okay
+FEO070: but uh
+FEO072: so do you wanna write him an email then
+MEE073: sure
+FEO072: that'd be good
+FEO072: um
+FEO072: and uh when i get home today which will be before
+FEO072: um
+FEO072: before half past six i will make that file readable writable everything
+MEE073: oh yeah sure
+MEE073: yeah no no big rush
+FEO072: uh uh
+FEO072: well i i will
+MEE073: although just to get it out of the way
+MEE073: so i'll try and remember to do that to my own s
+FEO072: well i will i will need your snippets of code or it'd be good if i had them by tomorrow evening
+MEE073: yeah
+MEE073: yeah
+MEE073: yep
+FEO072: oh i was gonna ask um
+FEO072: at the moment your search window
+FEO072: how is it organised
+MEE073: just basic um pretty much like the interim do you wanna do you have the interim stuff
+MEE073: just um sorta like google type thing and just um oh
+FEO072: but at the beginning it when you haven't searched yet
+FEO072: is it is it just is it still divided into two and the bottom half is just just empty
+MEE073: yeah
+MEE073: yeah
+FEO072: okay
+MEE073: then as these come up it'll just pop 'em in there
+FEO072: and then if you i don't know double click on one
+MEE073: it doesn't do anything yet
+MEE073: s like that's that's the other big part
+FEO072: okay
+MEE073: i mean how to get that that communication between the two different kinds of windows
+FEO072: yeah
+MEE073: because the thing is if we have different things in here like transcripts versus summaries versus topics
+FEO072: yeah yeah yeah
+MEE073: um that was why it was sorta deciding to get the three panes in there instead of just the one
+FEO072: hmm
+MEE073: um
+MEE073: yeah so so there's a couple of those little things as we yeah exact it's beautiful
+FEO072: well y y this this is the icon by the way
+MEE071: hmm
+MEE073: yeah m m. makes more sense
+FEO072: um yeah maybe you wanna do um left handed um yeah one left click um highlights the the result in whatever you've got open
+MEE073: okay
+MEE073: is that how it works in the other ones
+MEE073: in like the other windows like the various like um if we're in the topic
+FEO072: which other ones
+FEO072: um yeah
+MEE073: or
+FEO072: usually one left click it's highlights it cross highlights everything i think
+FEO072: yeah
+MEE073: if you have like a particular w window that you want me to mimic its behaviour
+MEE073: then like just find it in the programme and just say okay just how this one does it
+MEE073: so if it's like the topic window or the whatever
+FEO072: mm well it's difficult because
+MEE073: so then i can just sorta trace back and figure out what objects they are and bring 'em into here
+FEO072: well you could look up
+MEE073: so
+FEO072: mm no that's difficult
+FEO072: because it the transcription window does cross highlighting
+FEO072: in a very awkward way because it has to find the topic first
+MEE073: hmm
+MEE073: okay
+FEO072: that was that was a pain
+FEO072: and um when you when you g um right click on a topic it pops open the list of meetings that contain that pop po topic
+FEO072: and um and that works when you when you left double click on a topic oh on a meeting sorry then it loads it
+MEE073: okay
+FEO072: so you could
+FEO072: you could take that for loading
+MEE073: right
+FEO072: so if we have that um the same on this one at least that you if you double left lick then it loads
+MEE073: okay
+FEO070: mm
+FEO072: mm
+MEE073: so one left click just highlights is that
+FEO072: highlights um yeah
+FEO072: i mean a hi obviously highlights whatever you've clicked on here but also highlights um
+MEE073: oh just the item in
+MEE073: the transcript or whatever it is
+FEO072: actually it's difficult because
+MEE073: the
+FEO070: can i have it
+MEE073: if even if we could just
+FEO072: because you n you don't you only ever have one meeting open and those results will be op i well i suppose if you have a if you have a local search
+FEO070: well the one meeting
+FEO072: then it could cross highlight
+MEE073: yeah
+MEE073: that should be possible
+FEO072: because you know if you get back several different meetings here and you've only got one meeting open then you can't cross out anything
+MEE073: right
+MEE073: oh yeah
+MEE073: although yeah this this will uh this is actually different from how we print it up here
+MEE073: like if we're doing a global search
+MEE073: then we are gonna do it like how we said before and pop up a list of the various meetings that found those terms
+MEE073: and then we'll either you know multi select or you know
+FEO072: okay
+MEE073: choose the one we wanna actually do this wi i think multi select would make the most sense
+FEO072: what do you mean by multi select
+MEE073: well just um if there's like three of the top meetings like like we said before
+MEE073: language we're looking for the l word language and get the highest rated ones
+MEE073: to actually look for the terms we're not loading it on a val of seventy six i mean or seventy five whatever it is
+FEO072: mm-hmm
+FEO072: oh okay
+MEE073: um so the r the results from that will you know narrow down what we're gonna use for the local search
+MEE073: then we'll just do the local search on those ones that are chosen
+MEE073: and if we can yeah
+FEO072: oh i see what you mean yeah
+FEO072: okay
+MEE073: so it it will be a bit different from from how that is right now when when we do the global search at least
+FEO072: well i i i in any case if you left click on on a result that is contained in the meeting that is currently open then it should cross highlight
+MEE073: yep
+MEE073: yes yes
+FEO072: if not it can't
+MEE073: exactly yep
+FEO072: so
+MEE073: okay
+FEO070: um it should be fairly simple to just get the topics and the summaries fro using that text extractor thingy you wrote ray
+MEE071: yeah you have to start again
+FEO070: you just like or
+MEE071: it's just do topics instead of seg yeah you have to get the topics out instead of the segments
+FEO070: yeah
+MEE071: uh yeah
+FEO070: excuse me
+MEE073: hmm
+FEO070: i just realised i haven't done that part yet
+FEO072: can you make
+FEO072: is it d very difficult to make another another gui but only for a global search
+MEE073: um so that we search two different
+FEO072: just just take that away the the local check box
+MEE073: right
+MEE073: yeah
+MEE073: that's actually fairly
+FEO070: to have for the start up
+FEO072: because um hmm
+FEO070: oh
+FEO070: to have for the start up
+FEO072: yeah because in the start up screen you can't have a
+FEO070: uh-huh
+MEE073: you know local anyways yeah
+MEE073: no that's easy
+MEE073: sure yep
+FEO072: yeah would you make that
+FEO072: that'd be really handy
+MEE073: that's that's quite t straight forward
+FEO072: everything else can just stay the same you know
+MEE073: yeah
+FEO072: in fact you can just leave everything as it is and just remove the check box
+MEE073: mm-hmm
+FEO072: radio button
+MEE073: yeah
+MEE071: to you're gonna be able to do a global search for topics
+FEO070: yeah g uh that was li like yeah if i'll make a just index
+MEE071: is that what you mean yeah
+MEE073: yeah
+MEE071: yeah
+MEE073: exactly
+MEE071: okay
+MEE071: yeah yeah
+MEE071: okay
+MEE071: yeah i didn't think you'd bother with that but yeah cool
+FEO070: what
+MEE071: i didn't think we're gonna bother with that
+MEE071: but yeah
+MEE073: well it it kinda makes sense
+FEO070: well i i mean i i'm f it's not first priority maybe but don't know
+MEE071: yeah it does isn't it
+MEE073: it would be kinda cool
+MEE071: yeah
+MEE073: actually are we bothering with our topic stuff still
+MEE071: yeah
+FEO070: but uh
+MEE071: what
+MEE073: or is that sorta gone like our own topic segment
+MEE071: with
+MEE073: like since we can't do the labelling and all the rest
+MEE073: we are still doing our topic segment
+MEE073: well you are you are i guess
+MEE071: well we'll certainly do it enough to make it so we can do some numerical analysis on the yeah but at at the very least
+MEE073: okay
+MEE073: but we're not gonna be we won't be l doing a global search on the topics for our topics since they don't have labels
+FEO072: mm
+MEE071: no
+MEE073: probably
+MEE073: okay
+FEO070: yeah
+MEE073: la label all the label ones i'll open 'em
+MEE071: exactly
+MEE071: yeah
+MEE073: yeah all the label twos yeah
+MEE071: uh yeah
+MEE073: i don't know
+MEE073: okay
+MEE071: no we won't be doing that
+MEE071: well yeah even if even if i happen to manage to make it decent keywords
+MEE073: mm
+MEE071: i don't think we can expect you to also come up with the search thing for it as well
+MEE073: yeah okay
+MEE073: yeah okay
+MEE073: well no it will be kind of straight forward
+MEE071: so
+MEE073: like if you're creating if you're creating x. m. l. files of this
+MEE071: would yeah
+MEE071: but if i collate yeah
+MEE071: yeah if i create x. m. l. files but if i m i'm not gonna do that
+MEE073: yeah
+MEE071: um i did have a look at trying to create x. m. l. files
+MEE071: it did look like a quite a a mission really
+MEE071: i suppose it's not it's it's as straightforward as writing in x. m. l. files
+MEE071: but it's but it's organising the segment data though
+MEE071: it would just looks so complicated to get it from
+MEE071: the um from a plain text file back into organise it by who which speaker speaks what and how n doing the segment i think that was the stupidest way they could ever have organised the whole thing if you ask me
+FEO070: yeah
+MEE073: hmm
+MEE071: but organise it by time not by speaker
+MEE071: but yeah
+MEE073: hmm
+MEE071: but
+MEE071: so i don't know really what we're gonna do about that
+FEO072: okay
+FEO070: yeah
+FEO072: are we done
+FEO070: yeah
+FEO070: i guess we just
+FEO070: see what steve says about the re evaluation and then like we'll keep in touch by email if we need
+MEE073: yeah
+MEE073: yep
+MEE073: right
+FEO070: anything
+FEO070: i guess we will see you on thursday
+MEE073: mm
+FEO070: and monday
+MEE073: mm-hmm
+FEO070: d. n. l. g.
+MEE071: yeah we don't
+MEE071: do we need another meeting this week
+MEE073: hmm
+MEE073: probably not
+MEE073: i mean just get work done
+MEE073: i think that's what i've gotta do
+FEO070: we can just email if we need other
+MEE071: mm
+MEE073: yeah
+MEE071: mm
+FEO072: hmm
+FEO070: i guess
+FEO072: okay
+FEO070: hooray
+FEO070: okay
