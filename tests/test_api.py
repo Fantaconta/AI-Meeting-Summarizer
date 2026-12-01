@@ -78,3 +78,11 @@ def test_long_transcript_is_chunked_and_merged(monkeypatch):
     assert len(calls) == 4  # 3 chunks + merge
     assert out.summary == "Whole meeting."
     assert len(out.decisions) == 1 and len(out.action_items) == 1  # deduped
+
+
+def test_scoring_decisions_without_owners():
+    pred = {"summary": "x", "decisions": ["The remote will use a kinetic battery"], "action_items": [{"task": "Build a clay prototype", "owner": "Ben"}]}
+    ref = {"summary": "x", "decisions": ["The remote will use a kinetic battery.", "The remote will have a latex case."],
+           "action_items": [{"task": "Two members will build a prototype using modeling clay"}]}
+    s = score_meeting(pred, ref)
+    assert s["decision_recall"] == 0.5 and s["owner_accuracy"] is None and s["action_recall"] == 1.0
