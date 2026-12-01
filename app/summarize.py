@@ -27,11 +27,15 @@ class Extraction(BaseModel):
     action_items: list[ActionItemOut] = Field(default_factory=list)
 
 
-def parse_extraction(raw: str) -> Extraction:
+def parse_json(raw: str) -> dict:
     match = re.search(r"\{.*\}", raw, re.DOTALL)
     if not match:
         raise ValueError("LLM returned no JSON object")
-    return Extraction.model_validate(json.loads(match.group(0)))
+    return json.loads(match.group(0))
+
+
+def parse_extraction(raw: str) -> Extraction:
+    return Extraction.model_validate(parse_json(raw))
 
 
 def _chat(system: str, user: str) -> str:
@@ -97,13 +101,70 @@ def _dedupe(items, key):
     return out
 
 
+STYLES = {
+    "concise": "Keep summaries short: 2-4 sentences.",
+    "detailed": "Write thorough summaries that cover every topic discussed, in 5-8 sentences.",
+    "executive": "Write for a busy executive: lead with outcomes, risks and next steps, in 2-3 sentences.",
+}
+
+SECTION_SYSTEM = """You turn one section of a meeting transcript into structured notes.
+Return ONLY a JSON object:
+{{"title": "short topic title, max 8 words",
+ "summary": "summary of this section",
+ "decisions": ["each decision actually made in this section"],
+ "action_items": [{{"task": "...", "owner": "person's name or role, or null", "due": "deadline text or null"}}]}}
+{style}
+Rules: use only information in the transcript; never invent owners or dates (use null);
+do not list discussion points as decisions."""
+
+
+class Section(BaseModel):
+    title: str = ""
+    summary: str = ""
+
+
+class Analysis(BaseModel):
+    summary: str
+    sections: list[Section]
+    decisions: list[str]
+    action_items: list[ActionItemOut]
+
+
+def split_transcript(transcript: str, max_words: int | None = None) -> list[str]:
+    return _chunks(transcript, max_words or settings.llm_chunk_words)
+
+
+def analyze(texts: list[str], style: str = "concise") -> Analysis:
+    """Analyze each section of a meeting, then combine into an overall summary, decisions and actions."""
+    style_rule = STYLES.get(style, STYLES["concise"])
+    system = SECTION_SYSTEM.format(style=style_rule)
+    sections, decisions, actions = [], [], []
+    for text in texts:
+        data = parse_json(_chat(system, f"Transcript section:\n\n{text}"))
+        ex = Extraction.model_validate(data)
+        sections.append(Section(title=str(data.get("title", "")).strip(), summary=ex.summary))
+        decisions += ex.decisions
+        actions += ex.action_items
+    if len(sections) == 1:
+        overall = sections[0].summary
+    else:
+        joined = "\n".join(f"Part {i + 1} ({s.title}): {s.summary}" for i, s in enumerate(sections))
+        merge = f'You merge partial meeting summaries into one overall summary. {style_rule} Return ONLY JSON: {{"summary": "..."}}.'
+        overall = str(parse_json(_chat(merge, joined)).get("summary", ""))
+    return Analysis(
+        summary=overall, sections=sections,
+        decisions=_dedupe(decisions, lambda d: d),
+        action_items=_dedupe(actions, lambda a: a.task),
+    )
+
+
 def extract(transcript: str) -> Extraction:
     pieces = _chunks(transcript, settings.llm_chunk_words)
     parts = [parse_extraction(_chat(SYSTEM, f"Transcript:\n\n{p}")) for p in pieces]
     if len(parts) == 1:
         return parts[0]
     joined = "\n".join(f"Part {i + 1}: {p.summary}" for i, p in enumerate(parts))
-    summary = json.loads(re.search(r"\{.*\}", _chat(MERGE_SYSTEM, joined), re.DOTALL).group(0))["summary"]
+    summary = parse_json(_chat(MERGE_SYSTEM, joined))["summary"]
     return Extraction(
         summary=summary,
         decisions=_dedupe([d for p in parts for d in p.decisions], lambda d: d),
