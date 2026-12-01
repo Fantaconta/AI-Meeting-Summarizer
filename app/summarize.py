@@ -51,6 +51,16 @@ def _chat(system: str, user: str) -> str:
         )
         resp.raise_for_status()
         return resp.json()["message"]["content"]
+    if settings.llm_provider == "gemini":
+        from google import genai
+        from google.genai import types
+        resp = genai.Client(api_key=settings.gemini_api_key or None).models.generate_content(
+            model=settings.gemini_model,
+            contents=user,
+            config=types.GenerateContentConfig(
+                system_instruction=system, response_mime_type="application/json", temperature=0),
+        )
+        return resp.text
     import anthropic
     msg = anthropic.Anthropic(api_key=settings.anthropic_api_key).messages.create(
         model=settings.llm_model, max_tokens=2000, system=SYSTEM,
