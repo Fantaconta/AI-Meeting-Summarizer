@@ -19,14 +19,13 @@ Backend pipeline that turns meeting audio into a transcript, summary, decisions 
 ## Run it
 
 ```bash
-ollama pull llama3.1:8b         # local LLM, no API key needed
-cp .env.example .env
+cp .env.example .env            # put your GEMINI_API_KEY in .env
 docker compose up -d            # PostgreSQL (schema auto-loaded)
 pip install -r requirements.txt # also needs ffmpeg on PATH
 uvicorn app.main:app --reload
 ```
 
-The LLM runs through [Ollama](https://ollama.com) (`OLLAMA_URL`, `OLLAMA_MODEL`). If the API runs in Docker, use `http://host.docker.internal:11434`. Transcripts over `LLM_CHUNK_WORDS` words are extracted in chunks and merged, which helps smaller models on long meetings. Set `LLM_PROVIDER=anthropic` to use Claude instead.
+The LLM is Gemini by default (`GEMINI_API_KEY`). Set `LLM_PROVIDER=ollama` to use a local [Ollama](https://ollama.com) model instead (`OLLAMA_URL`, `OLLAMA_MODEL`), or `anthropic` for Claude. If the API runs in Docker, use `http://host.docker.internal:11434`. Transcripts over `LLM_CHUNK_WORDS` words are extracted in chunks and merged, which helps smaller models on long meetings. Set `LLM_PROVIDER=anthropic` to use Claude instead.
 
 ## API
 
@@ -60,5 +59,5 @@ AMI actions name roles ("the industrial designer will..."), not people, so owner
 ## Status and known gaps
 
 - Tested: API, status tracking, retries, JSON parsing and scoring (`pytest`, LLM mocked).
-- **Not yet run end to end:** Whisper on the AMI audio and the real LLM calls (the build environment had no Ollama server or Whisper model download).
-- The evaluation has not been run yet: it needs your Ollama model. Run it, read `eval/report.json`, and refine the prompt.
+- **Not yet run end to end:** Whisper on the AMI audio and the real LLM calls (the build environment had no LLM key and could not download the Whisper model).
+- The evaluation has not been run yet: it needs your Gemini key. Run it, read `eval/report.json`, and refine the prompt.

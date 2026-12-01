@@ -4,7 +4,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
     database_url: str = "postgresql+psycopg://meetings:meetings@localhost:5432/meetings"
-    llm_provider: str = "ollama"  # ollama | anthropic
+    llm_provider: str = "gemini"  # gemini | ollama | anthropic
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-2.5-flash"
     ollama_url: str = "http://localhost:11434"
     ollama_model: str = "llama3.1:8b"
     ollama_num_ctx: int = 16384
