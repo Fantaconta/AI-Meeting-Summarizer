@@ -26,11 +26,19 @@ def split_audio(path: str, workdir: str, seconds: int) -> list[str]:
     return sorted(str(p) for p in Path(workdir).glob("chunk_*.wav"))
 
 
-def transcribe_file(path: str) -> str:
+def transcribe_chunks(path: str) -> list[tuple[float, float, str]]:
+    """Audio or video -> [(start_sec, end_sec, text)], one entry per chunk (ffmpeg extracts the audio track)."""
     model = _get_model()
-    parts = []
+    out = []
     with tempfile.TemporaryDirectory() as tmp:
-        for chunk in split_audio(path, tmp, settings.chunk_seconds):
-            segments, _ = model.transcribe(chunk)
-            parts.append(" ".join(s.text.strip() for s in segments))
-    return "\n".join(p for p in parts if p)
+        for i, chunk in enumerate(split_audio(path, tmp, settings.chunk_seconds)):
+            segments, info = model.transcribe(chunk)
+            text = " ".join(s.text.strip() for s in segments)
+            start = i * settings.chunk_seconds
+            if text.strip():
+                out.append((float(start), float(start + info.duration), text))
+    return out
+
+
+def transcribe_file(path: str) -> str:
+    return "\n".join(text for _, _, text in transcribe_chunks(path))

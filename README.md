@@ -10,7 +10,7 @@ audio -> Whisper (chunked) -> Gemini -> PostgreSQL -> FastAPI
 | Requirement | Where |
 | --- | --- |
 | Python + FastAPI | `app/main.py` |
-| Whisper transcription (chunks long audio) | `app/transcribe.py` |
+| Whisper transcription (video or audio, split into timed chunks) | `app/transcribe.py` |
 | LLM summary, decisions, action items | `app/summarize.py` (Gemini default; Ollama or Claude optional) |
 | PostgreSQL storage | `schema.sql`, `app/models.py`, `docker-compose.yml` |
 | Background processing | `app/pipeline.py` |
@@ -44,13 +44,19 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload     # web app at http://localhost:8000 , API docs at /docs
 ```
 
-Open http://localhost:8000 for the web app: upload a recording or paste a transcript, watch the status update live, search meetings by text or owner, read the summary, decisions, action items and transcript, and retry failed jobs.
+Open http://localhost:8000 for the web app (blue, single page, no build step):
+
+1. Drop in a meeting **video or audio** recording (MP4, MOV, WEBM, MP3, WAV, M4A), or switch to pasting a transcript.
+2. Pick a notes style: **Concise**, **Detailed** or **Executive brief**.
+3. Watch live progress (uploaded, listening, analyzing, ready).
+4. Read the brief: overview, a **section-by-section breakdown with timestamps** (the recording is split into ~10-minute chunks and each is analyzed), decisions, next steps with owners and due dates, and the full transcript. "Copy notes" puts the brief on your clipboard.
+5. Search past meetings by text or owner, and retry failed jobs.
 
 | Method | Path | Purpose |
 | --- | --- | --- |
-| POST | `/meetings` | multipart: `title` + `audio` file or `transcript` text; returns 202 and an id |
+| POST | `/meetings` | multipart: `title`, `audio` (video or audio file) or `transcript`, optional `style`; returns 202 and an id |
 | GET | `/meetings/{id}/status` | `queued / transcribing / summarizing / done / failed`, attempts, error |
-| GET | `/meetings/{id}` | transcript, summary, decisions, action items |
+| GET | `/meetings/{id}` | summary, timed sections, decisions, action items, transcript |
 | GET | `/meetings?q=&owner=` | search summaries/transcripts, or find a person's tasks |
 | POST | `/meetings/{id}/retry` | re-run a failed meeting |
 

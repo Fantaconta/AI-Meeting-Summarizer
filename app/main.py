@@ -7,7 +7,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
-from . import pipeline
+from . import pipeline, summarize
 from .config import settings
 from .db import Base, engine, get_db
 from .models import ActionItem, Meeting
@@ -28,12 +28,15 @@ def upload_meeting(
     title: str = Form(...),
     audio: UploadFile | None = File(None),
     transcript: str | None = Form(None),
+    style: str = Form("concise"),
     db: Session = Depends(get_db),
 ):
-    """Upload an audio file OR paste a transcript. Processing runs in the background."""
+    """Upload a meeting recording (video or audio) OR paste a transcript. Processing runs in the background."""
+    if style not in summarize.STYLES:
+        raise HTTPException(422, f"style must be one of {sorted(summarize.STYLES)}")
     if not audio and not transcript:
         raise HTTPException(422, "Provide an audio file or a transcript")
-    meeting = Meeting(title=title, transcript=transcript)
+    meeting = Meeting(title=title, transcript=transcript, style=style)
     if audio:
         name = f"{uuid.uuid4().hex}_{Path(audio.filename or 'audio').name}"
         with open(Path(settings.upload_dir) / name, "wb") as f:
