@@ -1,5 +1,19 @@
 # AI Meeting Summarizer
 
+## Quick start (simplest way, with Gemini)
+
+Get a key at https://aistudio.google.com/apikey, then:
+
+```bash
+pip install google-genai
+export GEMINI_API_KEY=your-key        # Windows PowerShell: $env:GEMINI_API_KEY="your-key"
+python summarize.py samples/ES2008c.mp3
+```
+
+`summarize.py` sends the recording (or a `.txt` transcript) to Gemini and prints the summary, decisions and action items; the full result, including the transcript, is saved next to the input as `<name>.summary.json`. Set `GEMINI_MODEL` to use a different Gemini model (default `gemini-2.5-flash`). No Docker, database or ffmpeg needed.
+
+Below is the fuller version of the project (API server, database, background jobs, evaluation).
+
 Backend pipeline that turns meeting audio into a transcript, summary, decisions and action items (with owners), stores them in PostgreSQL and serves them through a FastAPI API. See `docs/architecture.md` for the diagram and `schema.sql` for the schema.
 
 ## Run it
