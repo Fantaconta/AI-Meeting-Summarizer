@@ -22,6 +22,12 @@ def startup():
     Path(settings.upload_dir).mkdir(exist_ok=True)
 
 
+@app.get("/health")
+def health():
+    """Liveness check used by the Streamlit app and for monitoring."""
+    return {"status": "ok"}
+
+
 @app.post("/meetings", response_model=MeetingStatus, status_code=202)
 def upload_meeting(
     background: BackgroundTasks,

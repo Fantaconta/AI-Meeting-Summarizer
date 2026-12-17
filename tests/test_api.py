@@ -115,3 +115,7 @@ def test_scoring_decisions_without_owners():
            "action_items": [{"task": "Two members will build a prototype using modeling clay"}]}
     s = score_meeting(pred, ref)
     assert s["decision_recall"] == 0.5 and s["owner_accuracy"] is None and s["action_recall"] == 1.0
+
+
+def test_health(client):
+    assert client.get("/health").json() == {"status": "ok"}
