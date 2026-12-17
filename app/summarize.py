@@ -4,6 +4,7 @@ import re
 
 from pydantic import BaseModel, Field
 
+from . import groq_client
 from .config import settings
 
 SYSTEM = """You turn meeting transcripts into structured notes.
@@ -39,38 +40,8 @@ def parse_extraction(raw: str) -> Extraction:
 
 
 def _chat(system: str, user: str) -> str:
-    """Send one request to the configured LLM provider and return the raw text."""
-    if settings.llm_provider == "ollama":
-        import httpx
-        resp = httpx.post(
-            f"{settings.ollama_url}/api/chat",
-            json={
-                "model": settings.ollama_model,
-                "stream": False,
-                "format": "json",
-                "options": {"temperature": 0, "num_ctx": settings.ollama_num_ctx},
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            },
-            timeout=900,
-        )
-        resp.raise_for_status()
-        return resp.json()["message"]["content"]
-    if settings.llm_provider == "gemini":
-        from google import genai
-        from google.genai import types
-        resp = genai.Client(api_key=settings.gemini_api_key or None).models.generate_content(
-            model=settings.gemini_model,
-            contents=user,
-            config=types.GenerateContentConfig(
-                system_instruction=system, response_mime_type="application/json", temperature=0),
-        )
-        return resp.text
-    import anthropic
-    msg = anthropic.Anthropic(api_key=settings.anthropic_api_key).messages.create(
-        model=settings.llm_model, max_tokens=2000, system=SYSTEM,
-        messages=[{"role": "user", "content": user}],
-    )
-    return msg.content[0].text
+    """Send one request to the LLM (Groq) and return the raw text."""
+    return groq_client.chat(system, user)
 
 
 def _chunks(transcript: str, max_words: int) -> list[str]:

@@ -1,17 +1,18 @@
-"""AI Meeting Summarizer: the whole project in one file.
+"""AI Meeting Summarizer: the whole project in one file, powered by Groq.
 
-Audio -> Whisper transcript -> Gemini summary / decisions / action items -> PostgreSQL,
+Audio/video -> Groq Whisper transcript -> Groq Llama summary / decisions / action items -> PostgreSQL or SQLite,
 served by FastAPI with background jobs, status tracking, retries, and an evaluation command.
 
-Setup:   pip install fastapi uvicorn python-multipart sqlalchemy "psycopg[binary]" faster-whisper google-genai
+Setup:   pip install fastapi uvicorn python-multipart sqlalchemy "psycopg[binary]" httpx
          (ffmpeg must be on PATH for audio chunking)
-Env:     GEMINI_API_KEY   required
+Env:     GROQ_API_KEY     required (https://console.groq.com/keys)
          DATABASE_URL     default sqlite:///meetings.db ; for PostgreSQL use
                           postgresql+psycopg://meetings:meetings@localhost:5432/meetings
-         GEMINI_MODEL (gemini-2.5-flash), WHISPER_MODEL (base), CHUNK_SECONDS (600), MAX_RETRIES (3)
+         GROQ_MODEL (llama-3.3-70b-versatile), GROQ_WHISPER_MODEL (whisper-large-v3-turbo),
+         CHUNK_SECONDS (600), MAX_RETRIES (3)
 
 Run:     python standalone/meeting_summarizer.py serve                 # API at http://localhost:8000/docs
-         python standalone/meeting_summarizer.py summarize FILE         # audio or .txt, prints result, no server/DB
+         python standalone/meeting_summarizer.py summarize FILE         # audio, video or .txt; prints result, no server/DB
          python standalone/meeting_summarizer.py eval samples/          # score vs <name>.human.json, writes eval_report.json
 """
 import argparse
@@ -33,12 +34,14 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, rela
 
 # ----------------------------------------------------------------------------- config
 DATABASE_URL = os.environ.get("DATABASE_URL", "sqlite:///meetings.db")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "base")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_WHISPER_MODEL = os.environ.get("GROQ_WHISPER_MODEL", "whisper-large-v3-turbo")
+GROQ_URL = "https://api.groq.com/openai/v1"
 CHUNK_SECONDS = int(os.environ.get("CHUNK_SECONDS", "600"))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
 UPLOAD_DIR = Path(os.environ.get("UPLOAD_DIR", "uploads"))
-LLM_CHUNK_WORDS = int(os.environ.get("LLM_CHUNK_WORDS", "6000"))  # longer transcripts are summarized in parts
+LLM_CHUNK_WORDS = int(os.environ.get("LLM_CHUNK_WORDS", "2500"))  # longer transcripts are summarized in parts
 
 # ----------------------------------------------------------------------------- database
 class Base(DeclarativeBase):
@@ -93,30 +96,40 @@ def get_db():
         db.close()
 
 
-# ----------------------------------------------------------------------------- transcription (Whisper)
-_whisper = None
+# ----------------------------------------------------------------------------- Groq API helper
+def _groq(path: str, **kwargs):
+    import httpx
+    key = os.environ.get("GROQ_API_KEY") or GROQ_API_KEY
+    if not key:
+        raise RuntimeError("GROQ_API_KEY is not set")
+    for attempt in range(3):
+        resp = httpx.post(f"{GROQ_URL}{path}", headers={"Authorization": f"Bearer {key}"}, timeout=600, **kwargs)
+        if resp.status_code == 429 and attempt < 2:  # rate limited: wait as long as Groq asks (max 30 s), then retry
+            time.sleep(min(float(resp.headers.get("retry-after", 5)), 30))
+            continue
+        resp.raise_for_status()
+        return resp.json()
 
 
+# ----------------------------------------------------------------------------- transcription (Groq Whisper)
 def transcribe_file(path: str) -> str:
-    """Split long audio into chunks with ffmpeg, then transcribe each chunk with faster-whisper."""
-    global _whisper
-    if _whisper is None:
-        from faster_whisper import WhisperModel
-        _whisper = WhisperModel(WHISPER_MODEL, compute_type="int8")
+    """Extract audio with ffmpeg, cut it into chunks, and transcribe each chunk with Groq's hosted Whisper."""
     parts = []
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(
-            ["ffmpeg", "-y", "-i", path, "-ar", "16000", "-ac", "1", "-f", "segment",
-             "-segment_time", str(CHUNK_SECONDS), str(Path(tmp) / "chunk_%04d.wav")],
+            ["ffmpeg", "-y", "-i", path, "-vn", "-ar", "16000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "32k",
+             "-f", "segment", "-segment_time", str(CHUNK_SECONDS), str(Path(tmp) / "chunk_%04d.mp3")],
             check=True, capture_output=True,
         )
-        for chunk in sorted(Path(tmp).glob("chunk_*.wav")):
-            segments, _ = _whisper.transcribe(str(chunk))
-            parts.append(" ".join(s.text.strip() for s in segments))
+        for chunk in sorted(Path(tmp).glob("chunk_*.mp3")):
+            with open(chunk, "rb") as f:
+                body = _groq("/audio/transcriptions", files={"file": (chunk.name, f, "audio/mpeg")},
+                             data={"model": GROQ_WHISPER_MODEL, "response_format": "json", "temperature": "0"})
+            parts.append(str(body.get("text", "")).strip())
     return "\n".join(p for p in parts if p)
 
 
-# ----------------------------------------------------------------------------- LLM extraction (Gemini)
+# ----------------------------------------------------------------------------- LLM extraction (Groq Llama)
 SYSTEM = """You turn meeting transcripts into structured notes.
 Return ONLY a JSON object with this shape:
 {"summary": "3-6 sentence summary",
@@ -127,18 +140,12 @@ do not list discussion points as decisions."""
 MERGE_SYSTEM = 'You merge partial meeting summaries into one. Return ONLY JSON: {"summary": "3-6 sentence summary of the whole meeting"}.'
 
 
-def _gemini(system: str, user, audio: tuple[bytes, str] | None = None) -> str:
-    from google import genai
-    from google.genai import types
-    contents = [user]
-    if audio:
-        contents = [user, types.Part.from_bytes(data=audio[0], mime_type=audio[1])]
-    resp = genai.Client(api_key=os.environ.get("GEMINI_API_KEY")).models.generate_content(
-        model=GEMINI_MODEL,
-        contents=contents,
-        config=types.GenerateContentConfig(system_instruction=system, response_mime_type="application/json", temperature=0),
-    )
-    return resp.text
+def _llm(system: str, user: str) -> str:
+    body = _groq("/chat/completions", json={
+        "model": GROQ_MODEL, "temperature": 0, "response_format": {"type": "json_object"},
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+    })
+    return body["choices"][0]["message"]["content"]
 
 
 def parse_json(raw: str) -> dict:
@@ -185,12 +192,12 @@ def _dedupe(items, key):
 
 def extract(transcript: str) -> dict:
     """Transcript -> {"summary", "decisions", "action_items"}; very long transcripts are done in parts."""
-    parts = [_clean(parse_json(_gemini(SYSTEM, f"Transcript:\n\n{p}"))) for p in _split(transcript, LLM_CHUNK_WORDS)]
+    parts = [_clean(parse_json(_llm(SYSTEM, f"Transcript:\n\n{p}"))) for p in _split(transcript, LLM_CHUNK_WORDS)]
     if len(parts) == 1:
         return parts[0]
     joined = "\n".join(f"Part {i + 1}: {p['summary']}" for i, p in enumerate(parts))
     return {
-        "summary": str(parse_json(_gemini(MERGE_SYSTEM, joined)).get("summary", "")),
+        "summary": str(parse_json(_llm(MERGE_SYSTEM, joined)).get("summary", "")),
         "decisions": _dedupe([d for p in parts for d in p["decisions"]], lambda d: d),
         "action_items": _dedupe([a for p in parts for a in p["action_items"]], lambda a: a["task"]),
     }

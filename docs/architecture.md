@@ -6,7 +6,7 @@ flowchart LR
     API -->|save file| FS[(uploads/)]
     API -->|insert status=queued| DB[(PostgreSQL)]
     API -->|BackgroundTasks| JOB[process_meeting]
-    JOB -->|ffmpeg chunks| W[faster-whisper]
+    JOB -->|ffmpeg chunks| W[Groq Whisper]
     W -->|transcript| JOB
     JOB -->|transcript| LLM[Claude API]
     LLM -->|JSON: summary, decisions, action items| JOB

@@ -15,7 +15,7 @@ FAKE = '{"summary": "Release moved.", "decisions": ["Move release to Monday"], "
 
 @pytest.fixture()
 def client(monkeypatch):
-    monkeypatch.setattr(ms, "_gemini", lambda system, user, audio=None: FAKE)
+    monkeypatch.setattr(ms, "_llm", lambda system, user: FAKE)
     monkeypatch.setattr(ms.time, "sleep", lambda s: None)
     with TestClient(ms.create_app()) as c:
         yield c
@@ -36,12 +36,12 @@ def test_upload_fetch_and_search(client):
 
 def test_retries_then_failed(client, monkeypatch):
     def boom(*a, **k):
-        raise RuntimeError("gemini down")
-    monkeypatch.setattr(ms, "_gemini", boom)
+        raise RuntimeError("llm down")
+    monkeypatch.setattr(ms, "_llm", boom)
     mid = client.post("/meetings", data={"title": "x", "transcript": "t"}).json()["id"]
     st = client.get(f"/meetings/{mid}/status").json()
-    assert st["status"] == "failed" and st["attempts"] == 3 and "gemini down" in st["error"]
-    monkeypatch.setattr(ms, "_gemini", lambda *a, **k: FAKE)
+    assert st["status"] == "failed" and st["attempts"] == 3 and "llm down" in st["error"]
+    monkeypatch.setattr(ms, "_llm", lambda *a, **k: FAKE)
     assert client.post(f"/meetings/{mid}/retry").status_code == 202
     assert client.get(f"/meetings/{mid}/status").json()["status"] == "done"
 
@@ -49,11 +49,11 @@ def test_retries_then_failed(client, monkeypatch):
 def test_long_transcript_chunked_and_merged(monkeypatch):
     calls = []
 
-    def fake(system, user, audio=None):
+    def fake(system, user):
         calls.append(system)
         return '{"summary": "Whole meeting."}' if system == ms.MERGE_SYSTEM else FAKE
 
-    monkeypatch.setattr(ms, "_gemini", fake)
+    monkeypatch.setattr(ms, "_llm", fake)
     monkeypatch.setattr(ms, "LLM_CHUNK_WORDS", 5)
     out = ms.extract("a b c d e\nf g h i j")
     assert len(calls) == 3 and out["summary"] == "Whole meeting."
@@ -73,7 +73,7 @@ def test_scoring_paraphrase_and_no_owner():
 
 
 def test_cli_summarize_text_file(monkeypatch, tmp_path):
-    monkeypatch.setattr(ms, "_gemini", lambda system, user, audio=None: FAKE)
+    monkeypatch.setattr(ms, "_llm", lambda system, user: FAKE)
     f = tmp_path / "m.txt"
     f.write_text("Ben: I'll fix login.")
     out = ms.summarize_path(str(f))

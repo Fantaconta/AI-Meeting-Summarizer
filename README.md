@@ -3,15 +3,15 @@
 Backend AI pipeline that turns meeting recordings into a transcript, a summary, decisions and action items (with owners), stores them in PostgreSQL and serves them through a FastAPI API.
 
 ```
-audio -> Whisper (chunked) -> Gemini -> PostgreSQL -> FastAPI
+audio/video -> Groq Whisper (chunked) -> Groq Llama -> PostgreSQL -> FastAPI
               background job: status tracking, 3 retries, error recording
 ```
 
 | Requirement | Where |
 | --- | --- |
 | Python + FastAPI | `app/main.py` |
-| Whisper transcription (video or audio, split into timed chunks) | `app/transcribe.py` |
-| LLM summary, decisions, action items | `app/summarize.py` (Gemini default; Ollama or Claude optional) |
+| Whisper transcription (video or audio, split into timed chunks) | `app/transcribe.py`, using Groq-hosted Whisper |
+| LLM summary, decisions, action items | `app/summarize.py`, calling Groq (Llama) through `app/groq_client.py` |
 | PostgreSQL storage | `schema.sql`, `app/models.py`, `docker-compose.yml` |
 | Background processing | `app/pipeline.py` |
 | Evaluation on 5+ meetings | `eval/evaluate.py` + `samples/` |
@@ -26,7 +26,7 @@ app/static/          web front end (single HTML page, no build step)
 eval/                evaluation script (scores output against human summaries)
 samples/             5 AMI meetings: .mp3 audio, .txt reference transcript, .human.json official summary
 scripts/fetch_ami.py downloads AMI meetings + summaries from the AMI corpus site
-standalone/          same project as single files: meeting_summarizer.py (everything), summarize_gemini.py (quick script)
+standalone/          same project as single files: meeting_summarizer.py (everything in one file)
 tests/               pytest suite (LLM mocked)
 docs/                architecture diagram and the original case-study deck
 schema.sql           PostgreSQL schema
@@ -38,7 +38,7 @@ docker-compose.yml   PostgreSQL for local development
 Needs Python 3.10+, ffmpeg and Docker.
 
 ```bash
-cp .env.example .env              # put your GEMINI_API_KEY in .env
+cp .env.example .env              # put your GROQ_API_KEY in .env (free key: https://console.groq.com/keys)
 docker compose up -d              # PostgreSQL, schema auto-loaded
 pip install -r requirements.txt
 uvicorn app.main:app --reload     # web app at http://localhost:8000 , API docs at /docs
@@ -65,16 +65,15 @@ curl -F title="ES2008c" -F audio=@samples/ES2008c.mp3 localhost:8000/meetings
 curl localhost:8000/meetings/1
 ```
 
-The LLM is Gemini by default. Set `LLM_PROVIDER=ollama` (local model, `OLLAMA_URL`, `OLLAMA_MODEL`) or `anthropic` in `.env` to switch. Transcripts over `LLM_CHUNK_WORDS` words are extracted in chunks and merged.
+Everything AI runs on [Groq](https://groq.com): speech-to-text with `whisper-large-v3-turbo` and summaries with `llama-3.3-70b-versatile` (change `GROQ_MODEL` / `GROQ_WHISPER_MODEL` in `.env` if Groq retires a model). Nothing is downloaded or run locally. Groq's free tier has rate limits (including a cap on audio minutes per hour), so a rate-limited call is retried automatically and a failed meeting can be retried from the page. Pasted transcripts over `LLM_CHUNK_WORDS` words are analyzed in sections and merged.
 
 ## Simpler options (no Docker or database)
 
 ```bash
-pip install fastapi uvicorn python-multipart sqlalchemy "psycopg[binary]" faster-whisper google-genai
-export GEMINI_API_KEY=your-key
+pip install fastapi uvicorn python-multipart sqlalchemy "psycopg[binary]" httpx
+export GROQ_API_KEY=your-key
 python standalone/meeting_summarizer.py serve                    # whole project in one file (SQLite by default)
 python standalone/meeting_summarizer.py summarize samples/ES2008c.mp3
-python standalone/summarize_gemini.py samples/ES2008c.mp3        # Gemini listens to the audio directly, nothing else needed
 ```
 
 ## Sample meetings and evaluation
@@ -90,4 +89,4 @@ Metrics: summary token-F1, decision recall, action-item recall/precision (fuzzy 
 ## Status
 
 - Tested with `pytest` (LLM mocked): API, status tracking, retries, JSON parsing, chunked extraction, scoring.
-- **Not yet run end to end** with a real Gemini key and the Whisper model. The evaluation results and prompt refinement are still to do.
+- **Not yet run end to end** with a real Groq key. The evaluation results and prompt refinement are still to do.

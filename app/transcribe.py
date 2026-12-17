@@ -1,42 +1,31 @@
-"""Speech-to-text with faster-whisper; long audio is split into chunks with ffmpeg."""
+"""Speech-to-text with Groq's hosted Whisper. Long audio or video is split into chunks with ffmpeg first."""
 import subprocess
 import tempfile
 from pathlib import Path
 
+from . import groq_client
 from .config import settings
-
-_model = None
-
-
-def _get_model():
-    global _model
-    if _model is None:
-        from faster_whisper import WhisperModel
-        _model = WhisperModel(settings.whisper_model, compute_type="int8")
-    return _model
 
 
 def split_audio(path: str, workdir: str, seconds: int) -> list[str]:
-    pattern = str(Path(workdir) / "chunk_%04d.wav")
+    """Extract the audio track and cut it into small mono MP3 chunks (keeps each upload well under Groq's size limit)."""
     subprocess.run(
-        ["ffmpeg", "-y", "-i", path, "-ar", "16000", "-ac", "1",
-         "-f", "segment", "-segment_time", str(seconds), pattern],
+        ["ffmpeg", "-y", "-i", path, "-vn", "-ar", "16000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "32k",
+         "-f", "segment", "-segment_time", str(seconds), str(Path(workdir) / "chunk_%04d.mp3")],
         check=True, capture_output=True,
     )
-    return sorted(str(p) for p in Path(workdir).glob("chunk_*.wav"))
+    return sorted(str(p) for p in Path(workdir).glob("chunk_*.mp3"))
 
 
 def transcribe_chunks(path: str) -> list[tuple[float, float, str]]:
-    """Audio or video -> [(start_sec, end_sec, text)], one entry per chunk (ffmpeg extracts the audio track)."""
-    model = _get_model()
+    """Audio or video -> [(start_sec, end_sec, text)], one entry per chunk."""
     out = []
     with tempfile.TemporaryDirectory() as tmp:
         for i, chunk in enumerate(split_audio(path, tmp, settings.chunk_seconds)):
-            segments, info = model.transcribe(chunk)
-            text = " ".join(s.text.strip() for s in segments)
+            duration, text = groq_client.transcribe_audio(chunk)
             start = i * settings.chunk_seconds
-            if text.strip():
-                out.append((float(start), float(start + info.duration), text))
+            if text:
+                out.append((float(start), float(start + duration), text))
     return out
 
 
